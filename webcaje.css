@@ -223,6 +223,52 @@ html { scroll-padding-top: 115px; }
   color: var(--zelena);
 }
 
+/* Odpočítavanie do sviatku čaju na titulke – číslice ako na digitálnych hodinách.
+   Nič nebliká, číslo sa len raz za deň zmení. */
+.odpocet { text-align: center; padding: 6px 0 10px; }
+.odpocet-cisla {
+  display: inline-flex; gap: 6px;
+  background: #3a3d34; border-radius: 9px; padding: 6px 11px;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+.odpocet-cisla span {
+  font-family: "Courier New", Consolas, monospace; font-weight: 700; font-size: 2.1em; line-height: 1;
+  color: #e9b860; text-shadow: 0 0 3px rgba(233, 184, 96, 0.35);
+}
+.blok .odpocet-text { margin: 10px 0 2px; font-weight: 600; color: var(--zelena-tmava); }
+.blok .odpocet-dnes { font-size: 1.2em; }
+.blok .odpocet-datum { margin: 0; color: var(--text-jemny); font-size: 0.9em; }
+.odpocet-dalsie { border-top: 1px solid var(--linka); padding-top: 10px; margin-top: 6px; font-size: 0.85em; }
+.blok .odpocet-dalsie p { margin: 0 0 2px; }
+.odpocet-nadpisik { color: var(--text-jemny); }
+/* Lístok ako z nástenného kalendára (mesiac hore, veľké číslo dňa) */
+.listok-riadok { display: flex; align-items: center; gap: 12px; margin-top: 6px; }
+.listok-riadok .udalost-nazov { margin: 0; }
+.listok {
+  position: relative; flex: 0 0 auto; width: 70px; text-align: center;
+  background: #fffdf7; border: 1px solid #d9cfb5; border-radius: 6px; overflow: hidden;
+  box-shadow: 0 2px 4px rgba(60, 50, 30, 0.18);
+}
+.listok-mesiac {
+  display: block; background: #b5523b; color: #fff; font-size: 0.72em; line-height: 1;
+  padding: 9px 2px 4px; letter-spacing: 0.04em;
+}
+/* dve krúžky hore, akoby lístok visel na špirále */
+.listok::before, .listok::after {
+  content: ""; position: absolute; top: 3px; width: 6px; height: 6px; border-radius: 50%; background: #fffdf7;
+}
+.listok::before { left: 16px; }
+.listok::after { right: 16px; }
+.listok-den { display: block; font-size: 2.1em; font-weight: 600; line-height: 1.1; padding: 2px 0 4px; color: var(--zelena-tmava); }
+
+/* V kalendári: čajové sviatky (Deň čaju) majú vlastnú farbu – patria celému čaju. */
+.cajovy-sviatok {
+  background: #fbf0d9;
+  border-left: 4px solid #e2b65a;
+  border-radius: 10px;
+  padding: 16px !important;
+}
+
 /* ---------- Článok ---------- */
 
 .rubrika { margin: 0 0 4px; color: var(--zelena); font-size: 0.8em; letter-spacing: 0.08em; text-transform: uppercase; }
@@ -798,4 +844,150 @@ html { scroll-padding-top: 115px; }
 .vrecko-kroky li { margin-bottom: 10px; line-height: 1.5; }
 .blok .viac-hore { margin-top: 0; }
 .blok .vrecko-upoutavka { margin-top: auto; }
+/* Stĺpec na titulke: hore blok (citát), pod ním samostatná upútavka */
+.stlpec { display: flex; flex-direction: column; gap: 16px; }
+.stlpec > .blok { flex: 1; }
+.stlpec > .vrecko-upoutavka { margin-top: 0; border: 1px solid var(--linka); border-radius: 14px; }
 .blok .viac-hore { margin-bottom: 16px; }
+
+/* ---- Kľúčová dierka na komode v izbe a pohľad do zásuvky (29. 11. 2026) ---- */
+/* Malý mosadzný štítok na zásuvke – bez krúžku a bez nápisu, má sa objaviť sám. */
+.izba .dierka {
+  position: absolute;
+  width: max(8px, 2%);
+  aspect-ratio: 2 / 3;
+  transform: translate(-50%, -50%);
+  padding: 0; border: 0; background: none; cursor: pointer;
+  border-radius: 50%;
+}
+.izba .dierka img { display: block; width: 100%; height: 100%; }
+/* Väčšia plocha na kliknutie (prst), ale neviditeľná */
+.izba .dierka::before { content: ""; position: absolute; inset: -14px -16px; }
+.izba .dierka:hover img, .izba .dierka:focus-visible img { filter: brightness(1.25) drop-shadow(0 0 3px rgba(255, 236, 180, 0.95)); }
+.izba .dierka:focus-visible { outline: 2px solid #fffdf7; outline-offset: 4px; }
+
+.zasuvka {
+  position: fixed; inset: 0; z-index: 1000;
+  background: #120c06;
+  display: flex; align-items: center; justify-content: center;
+  touch-action: none; user-select: none; -webkit-user-select: none;
+  cursor: crosshair;
+  animation: zasuvka-stmavni 0.5s ease both;
+  /* --h = výška dierky; všetko vnútri sa ráta z nej */
+  --h: min(84vh, 128vw);
+}
+.zasuvka[hidden] { display: none; }
+@keyframes zasuvka-stmavni { from { background: rgba(18, 12, 6, 0); } to { background: #120c06; } }
+
+.zasuvka-dierka {
+  position: relative;
+  height: var(--h);
+  width: calc(var(--h) * 2 / 3);
+  overflow: hidden;
+  /* Tvar kľúčovej dierky s mäkkým okrajom (vložený priamo, aby fungoval všade) */
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 120 180'%3E%3Cfilter id='m' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='1.6'/%3E%3C/filter%3E%3Cpath filter='url(%23m)' fill='%23fff' d='M50 16 A34 34 0 0 1 64 81 L72 150 L28 150 L36 81 A34 34 0 0 1 50 16 Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 120 180'%3E%3Cfilter id='m' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='1.6'/%3E%3C/filter%3E%3Cpath filter='url(%23m)' fill='%23fff' d='M50 16 A34 34 0 0 1 64 81 L72 150 L28 150 L36 81 A34 34 0 0 1 50 16 Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  animation: zasuvka-zvacsi 0.7s cubic-bezier(.2, .7, .2, 1) both;
+}
+@keyframes zasuvka-zvacsi { from { transform: scale(0.06); opacity: 0.2; } to { transform: scale(1); opacity: 1; } }
+/* Teplé tlmené svetlo – nehýbe sa so zásuvkou */
+.zasuvka-dierka::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 70% 55% at 50% 38%, rgba(255, 226, 160, 0.18), rgba(40, 20, 4, 0.5) 85%);
+}
+
+/* Vnútro zásuvky: široká scéna, ktorá sa posúva */
+.zasuvka-scena {
+  --F: calc(var(--h) * 0.32);   /* šírka rámika */
+  --G: calc(var(--h) * 0.14);   /* medzera medzi rámikmi */
+  position: absolute; left: 0; top: 0;
+  height: calc(var(--h) * 1.12);
+  width: calc(var(--h) * 2 / 3 + 5 * (var(--F) + var(--G)));
+  will-change: transform;
+}
+/* Zadná drevená stena */
+.zasuvka-stena {
+  position: absolute; left: 0; right: 0; top: 0; height: 66%;
+  background:
+    linear-gradient(to bottom, rgba(30, 16, 4, 0.75), rgba(30, 16, 4, 0) 14%),
+    repeating-linear-gradient(0deg, rgba(110, 70, 30, 0.10) 0 2px, rgba(0, 0, 0, 0) 2px 11px),
+    repeating-linear-gradient(0deg, rgba(255, 240, 210, 0.07) 0 1px, rgba(0, 0, 0, 0) 1px 23px),
+    linear-gradient(to bottom, #b88f5c, #c9a473 60%, #b68c58);
+}
+/* Dno zásuvky */
+.zasuvka-dno {
+  position: absolute; left: 0; right: 0; top: 66%; bottom: 0;
+  background:
+    linear-gradient(to bottom, rgba(40, 20, 4, 0.55), rgba(40, 20, 4, 0) 18%),
+    repeating-linear-gradient(90deg, rgba(110, 70, 30, 0.08) 0 2px, rgba(0, 0, 0, 0) 2px 14px),
+    linear-gradient(to bottom, #a9824f, #d8bb8c);
+}
+/* Rad rámikov opretých o zadnú stenu */
+.zasuvka-rad {
+  position: absolute; left: 0; right: 0;
+  top: calc(var(--h) * 0.21);
+  display: flex; gap: var(--G);
+  padding: 0 calc(var(--h) / 3 - var(--F) / 2);
+  perspective: calc(var(--h) * 3);
+}
+.zasuvka-ram {
+  margin: 0; flex: none; width: var(--F);
+  transform-origin: 50% 100%;
+  transform: rotateX(6deg) rotate(-1deg);
+}
+.zasuvka-ram:nth-child(even) { transform: rotateX(6deg) rotate(1.2deg); }
+.zasuvka-ram img {
+  display: block; width: 100%; height: auto; aspect-ratio: 1;
+  border: calc(var(--h) * 0.016) solid #8b6233;
+  border-radius: 3px;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 230, 170, 0.35),
+    calc(var(--h) * 0.012) calc(var(--h) * 0.02) calc(var(--h) * 0.03) rgba(30, 14, 2, 0.55);
+  background: #8b6233;
+  pointer-events: none;
+}
+/* Malý papierový štítok pod rámikom */
+.zasuvka-ram figcaption {
+  width: max-content; max-width: 100%;
+  margin: calc(var(--h) * 0.035) auto 0;
+  padding: 0.25em 0.7em;
+  background: #f4ead2; color: #4a3820;
+  font-size: max(11px, calc(var(--h) * 0.022));
+  line-height: 1.3; text-align: center;
+  border-radius: 2px;
+  box-shadow: 0 2px 4px rgba(30, 14, 2, 0.4);
+  transform: rotate(-2deg);
+}
+
+/* Jemný náznak: prst ukáže jedným smerom a zmizne */
+.zasuvka-prst {
+  position: absolute; left: 50%; top: 50%;
+  font-size: calc(var(--h) * 0.07);
+  pointer-events: none; opacity: 0;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.6));
+}
+.zasuvka-prst.ukaz { animation: zasuvka-prst 2.6s ease-in-out 1.1s both; }
+@keyframes zasuvka-prst {
+  0% { opacity: 0; transform: translate(-50%, -50%); }
+  20% { opacity: 1; }
+  70% { opacity: 1; transform: translate(40%, -50%); }
+  100% { opacity: 0; transform: translate(60%, -50%); }
+}
+
+.zasuvka-zavriet {
+  position: absolute; top: 12px; right: 14px;
+  width: 48px; height: 48px; border-radius: 50%;
+  border: 2px solid rgba(244, 234, 210, 0.7); background: rgba(18, 12, 6, 0.6);
+  color: #f4ead2; font-size: 30px; line-height: 1; cursor: pointer;
+}
+.zasuvka-zavriet:hover, .zasuvka-zavriet:focus-visible { background: #4f3a1e; outline: none; }
+.zasuvka-pod {
+  position: absolute; left: 12px; right: 12px; bottom: 1.5vh; margin: 0;
+  text-align: center; font-size: 0.85em;
+}
+.zasuvka-pod a { color: #f1e3c2; }
+
+@media (prefers-reduced-motion: reduce) {
+  .zasuvka, .zasuvka-dierka { animation: none; }
+  .zasuvka-prst.ukaz { animation-duration: 0.01s; }
+}

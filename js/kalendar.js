@@ -52,6 +52,14 @@ window.KALENDAR = [
     popis: "V tento deň sa táto stránka prvý raz ukázala na internete. Všetko najlepšie – a dajme si na to šálku čaju!",
     priblizne: false, vlastny: true, druh: "vlastny"
   }
+  // Edmond – deň narodenia nepoznáme, pripomíname si ho na meniny Edmunda (rozhodol Ujo Lubo 28. 11. 2026)
+  ,{
+    den: 1, mesiac: 12, rok: null,
+    nazov: "Meniny Edmunda – spomíname na Edmonda",
+    popis: "Kedy sa Edmond z ostrova Réunion narodil, nevie nikto. Tak si ho pripomíname aspoň v deň, keď má u nás meniny Edmund. Ako dvanásťročný chlapec, ktorý žil na plantáži ako otrok, vymyslel v roku 1841 jednoduchý spôsob, ako ručne opeliť kvet vanilky.",
+    priblizne: false, vlastny: false, druh: "osobnost",
+    odkaz: "svet_caju_vanilka_vonava.html#edmond", odkaz_text: "Chlapec, ktorý naučil svet pestovať vanilku"
+  }
 ];
 
 // Druhy dní: značka, ktorá sa ukáže pred názvom, a jej vysvetlenie v legende.

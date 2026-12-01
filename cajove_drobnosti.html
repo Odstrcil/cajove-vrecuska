@@ -36,6 +36,8 @@
       <a class="predmet" href="cajove_drobnosti_knihy.html" data-nazov="Knihy o čaji" style="left:18.9%; top:10.3%; width:24.8%; height:19%"><span class="skryte">Polička s knihami – knihy o čaji</span></a>
       <a class="predmet" href="cajove_drobnosti_ludia.html" data-nazov="Ľudia na stránke" style="left:29.6%; top:0.6%; width:14.8%; height:9.5%"><span class="skryte">Rámčeky so siluetami – ľudia na našej stránke</span></a>
       <a class="predmet" href="kniha_navstev.html" data-nazov="Kniha návštev" style="left:71.6%; top:31.3%; width:22.2%; height:15.6%"><span class="skryte">Kniha v izbe – kniha návštev</span></a>
+      <!-- Kľúčová dierka v strede spodnej zásuvky komody, pod medzerou medzi hornými zásuvkami (stred dierky). Bez krúžku a bez nápisu – má sa objaviť sama. -->
+      <button type="button" class="dierka" style="left:79.3%; top:61.6%" aria-haspopup="dialog" aria-controls="zasuvka"><img src="obrazky/zasuvka/dierka.svg" alt="Kľúčová dierka na zásuvke komody – nakuknúť dnu"></button>
       <!-- Pripravené na neskôr (zapnúť, až bude obsah):
       <a class="predmet" href="..." data-nazov="O zberateľovi" style="left:81.8%; top:5.9%; width:15.2%; height:22%">obraz s rukami</a>
       <a class="predmet" href="..." data-nazov="Mapa" style="left:55.3%; top:26.4%; width:9.8%; height:18.6%">glóbus</a>
@@ -43,6 +45,28 @@
       <a class="predmet" href="..." data-nazov="Kontakt" style="left:7.2%; top:60.5%; width:7.2%; height:5.9%">mobil</a>
       čajník na stolíku (left:36.1%; top:38.6%; width:26.4%; height:29.9%) – rezerva
       -->
+    </div>
+
+    <!-- Pohľad cez kľúčovú dierku do zásuvky. 6 rámikov = obrázky z UŽ uverejnených príspevkov na Instagrame
+         (kópie v obrazky/zasuvka). Nový príspevok vymení najstarší obrázok. -->
+    <div class="zasuvka" id="zasuvka" role="dialog" aria-modal="true" aria-label="Pohľad cez kľúčovú dierku do zásuvky komody" hidden>
+      <button type="button" class="zasuvka-zavriet" aria-label="Zavrieť">×</button>
+      <div class="zasuvka-dierka">
+        <div class="zasuvka-scena">
+          <div class="zasuvka-stena"></div>
+          <div class="zasuvka-dno"></div>
+          <div class="zasuvka-rad">
+            <figure class="zasuvka-ram"><img data-src="obrazky/zasuvka/001_stranka_spustena.jpg" alt="Obrázok z príspevku o otvorení stránky: stránka je spustená" width="560" height="560"><figcaption>Otvorenie stránky</figcaption></figure>
+            <figure class="zasuvka-ram"><img data-src="obrazky/zasuvka/002_vitajte.jpg" alt="Obrázok z príspevku o otvorení stránky: vitajte" width="560" height="560"><figcaption>Otvorenie stránky</figcaption></figure>
+            <figure class="zasuvka-ram"><img data-src="obrazky/zasuvka/003_preco_je_v_zime_zima.jpg" alt="Obrázok z príspevku o granátovom jablku: prečo je v zime zima" width="560" height="560"><figcaption>Granátové jablko</figcaption></figure>
+            <figure class="zasuvka-ram"><img data-src="obrazky/zasuvka/004_hades_pri_caji.jpg" alt="Obrázok z príspevku o granátovom jablku: Hádes pri čaji" width="560" height="560"><figcaption>Granátové jablko</figcaption></figure>
+            <figure class="zasuvka-ram"><img data-src="obrazky/zasuvka/005_pretek_v_burke.jpg" alt="Obrázok z príspevku o čajových plachetniciach: preteky v búrke" width="560" height="560"><figcaption>Čajové plachetnice</figcaption></figure>
+            <figure class="zasuvka-ram"><img data-src="obrazky/zasuvka/006_prichod_do_londyna.jpg" alt="Obrázok z príspevku o čajových plachetniciach: príchod do Londýna" width="560" height="560"><figcaption>Čajové plachetnice</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <div class="zasuvka-prst" aria-hidden="true">👉</div>
+      <p class="zasuvka-pod"><a href="https://www.instagram.com/cajove_vrecuska/">Celé príspevky nájdete na našom Instagrame @cajove_vrecuska</a></p>
     </div>
 
     <h2 class="podnadpis">V izbe nájdete</h2>
@@ -63,5 +87,6 @@
   <footer class="pata">
     <p>© 2026 Svet čajových vrecúšok</p>
   </footer>
+  <script src="js/zasuvka.js"></script>
 </body>
 </html>

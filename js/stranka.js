@@ -125,10 +125,15 @@
     return Math.round((kedy - dnes) / DEN_MS);
   }
 
-  function najblizsia() {
+  // Čajový sviatok (Deň čaju) – patrí celému čaju, na titulke má vlastné odpočítavanie.
+  function jeCajovySviatok(u) { return u.druh === "sviatok"; }
+
+  // filter: voliteľne len niektoré dni (napr. len čajové sviatky).
+  function najblizsia(filter) {
     var k = window.KALENDAR || [];
     var naj = null, najDni = Infinity;
     k.forEach(function (u) {
+      if (filter && !filter(u)) return;
       var d = dniDo(u);
       if (d < najDni) { naj = u; najDni = d; }
     });
@@ -168,12 +173,56 @@
     });
   }
 
+  // Titulka: hore odpočítavanie do sviatku čaju (ako digitálne hodiny),
+  // pod čiarou menším písmom najbližší iný deň z kalendára.
   function kalendarNaTitulke() {
     var box = document.getElementById("kalendar-udalost");
-    var n = najblizsia();
-    if (!box || !n) return;
-    var kedy = n.dni === 0 ? "Dnes" : (n.dni === 1 ? "Zajtra" : "O " + dni(n.dni));
-    vyplnUdalost(box, n.udalost, kedy);
+    if (!box) return;
+    var s = najblizsia(jeCajovySviatok);
+    var o = najblizsia(function (u) { return !jeCajovySviatok(u); });
+    if (!s) {
+      if (o) vyplnUdalost(box, o.udalost, o.dni === 0 ? "Dnes" : (o.dni === 1 ? "Zajtra" : "O " + dni(o.dni)));
+      return;
+    }
+    var odpocet = el("div", "odpocet");
+    if (s.dni === 0) {
+      odpocet.appendChild(el("p", "odpocet-text odpocet-dnes", "Dnes je Deň čaju! ☕"));
+    } else {
+      var cisla = el("div", "odpocet-cisla");
+      cisla.setAttribute("role", "img");
+      cisla.setAttribute("aria-label", String(s.dni));
+      String(s.dni).split("").forEach(function (z) { cisla.appendChild(el("span", null, z)); });
+      odpocet.appendChild(cisla);
+      // pod číslicami už len slovo (deň / dni / dní), číslo je vo veľkých číslach
+      var slovo = dni(s.dni).replace(/^\d+ /, "");
+      odpocet.appendChild(el("p", "odpocet-text", slovo + " do sviatku čaju"));
+    }
+    odpocet.appendChild(el("p", "odpocet-datum", "Deň čaju · " + s.udalost.den + ". " + MESIACE[s.udalost.mesiac - 1]));
+    box.appendChild(odpocet);
+    if (!o) return;
+    var dalsie = el("div", "odpocet-dalsie");
+    dalsie.appendChild(el("p", "odpocet-nadpisik", o.dni === 0 ? "V kalendári dnes:" : (o.dni === 1 ? "V kalendári zajtra:" : "V kalendári najbližšie:")));
+    // lístok ako z nástenného kalendára: hore mesiac, pod ním veľké číslo dňa
+    var riadok = el("div", "listok-riadok");
+    var listok = el("div", "listok");
+    listok.setAttribute("aria-label", o.udalost.den + ". " + MESIACE[o.udalost.mesiac - 1]);
+    listok.appendChild(el("span", "listok-mesiac", ["január", "február", "marec", "apríl", "máj", "jún", "júl",
+      "august", "september", "október", "november", "december"][o.udalost.mesiac - 1]));
+    listok.appendChild(el("span", "listok-den", String(o.udalost.den)));
+    riadok.appendChild(listok);
+    var nazov = el("p", "udalost-nazov");
+    var druh = druhUdalosti(o.udalost);
+    if (druh) {
+      var znacka = el("span", "udalost-znacka", druh.znacka);
+      znacka.title = druh.nazov;
+      znacka.setAttribute("aria-label", druh.nazov + ":");
+      nazov.appendChild(znacka);
+      nazov.appendChild(document.createTextNode(" "));
+    }
+    nazov.appendChild(document.createTextNode(o.udalost.nazov));
+    riadok.appendChild(nazov);
+    dalsie.appendChild(riadok);
+    box.appendChild(dalsie);
   }
 
   function zoznamKalendara() {
@@ -190,7 +239,7 @@
                             "August", "September", "Október", "November", "December"][mesiac - 1];
         zoznam.appendChild(el("li", "mesiac", nazovMesiaca));
       }
-      var li = el("li", n && n.udalost === u ? "udalost najblizsia" : "udalost");
+      var li = el("li", (n && n.udalost === u ? "udalost najblizsia" : "udalost") + (jeCajovySviatok(u) ? " cajovy-sviatok" : ""));
       if (n && n.udalost === u) li.appendChild(el("span", "stitok", n.dni === 0 ? "Dnes" : "Najbližšie"));
       vyplnUdalost(li, u);
       if (u.popis) li.appendChild(el("p", "udalost-popis", u.popis));
