@@ -991,3 +991,64 @@ html { scroll-padding-top: 115px; }
   .zasuvka, .zasuvka-dierka { animation: none; }
   .zasuvka-prst.ukaz { animation-duration: 0.01s; }
 }
+
+/* ---------- Lodný denník plavčíka (Život zberateľa) ---------- */
+/* Zošit: farba starého papiera, jemné linajky, ručné písmo len na nadpis, dátum a počítadlá.
+   Ručné písmo Caveat (voľná licencia SIL OFL) je uložené u nás v priečinku pismo – nie z Googlu. */
+@font-face {
+  font-family: "Caveat"; font-style: normal; font-weight: 500; font-display: swap;
+  src: url("pismo/caveat_latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Caveat"; font-style: normal; font-weight: 500; font-display: swap;
+  src: url("pismo/caveat_latin_ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Linajky sú nakreslené pri každom odseku zvlášť, aby písmo vždy ležalo na riadku
+   (aj po fotke či obrázku). Riadok = 32 px, linka tesne pod písmom. */
+.dennik {
+  --dl: 40px; --dp: 26px; --riadok: 32px;
+  max-width: 600px; margin: 28px auto 32px; padding: 22px var(--dp) 6px var(--dl);
+  background-color: #f4e8c8;
+  background-image:
+    /* zlomený a narovnaný roh vpravo hore */
+    linear-gradient(225deg, transparent 33px, rgba(120, 85, 30, 0.30) 34px, rgba(255, 250, 235, 0.55) 35.5px, transparent 37px),
+    linear-gradient(225deg, rgba(150, 110, 45, 0.09) 34px, transparent 34px),
+    /* dávno zaschnutý krúžok od hrnčeka čaju */
+    radial-gradient(circle at calc(100% - 70px) 62%, transparent 40px, rgba(140, 85, 30, 0.22) 41px, rgba(140, 85, 30, 0.09) 44px, transparent 47px),
+    radial-gradient(circle at calc(100% - 70px) 62%, rgba(165, 115, 45, 0.05) 41px, transparent 42px),
+    /* červená čiara okraja */
+    linear-gradient(90deg, transparent calc(var(--dl) - 14px), rgba(170, 70, 60, 0.35) calc(var(--dl) - 14px), rgba(170, 70, 60, 0.35) calc(var(--dl) - 13px), transparent calc(var(--dl) - 13px));
+  border: 1px solid #dccb9e; border-radius: 4px 10px 10px 4px;
+  box-shadow: 0 3px 14px rgba(80, 60, 20, 0.18), inset 0 0 40px rgba(150, 110, 40, 0.12);
+  color: #3a332a;
+}
+.dennik p {
+  margin: 0 calc(-1 * var(--dp)) 0 calc(-1 * var(--dl));
+  padding: 0 var(--dp) var(--riadok) var(--dl);
+  line-height: var(--riadok);
+  background-image: repeating-linear-gradient(transparent 0, transparent 24px, rgba(90, 110, 150, 0.22) 24px, rgba(90, 110, 150, 0.22) 25px, transparent 25px, transparent var(--riadok));
+}
+.dennik-nadpis, .dennik-datum, .dennik-pocitadla {
+  font-family: "Caveat", "Segoe Print", cursive; font-weight: 500;
+  color: #2c3e6b;
+}
+.dennik p.dennik-nadpis { font-size: 2.1em; line-height: 1.2; padding-bottom: 6px; background: none; transform: rotate(-1deg); }
+.dennik-datum { font-size: 1.3em; }
+.dennik p.dennik-pocitadla { font-size: 1.3em; text-align: right; }
+.dennik a { color: #2c3e6b; }
+.clanok .dennik figure { margin: 0 auto var(--riadok); }
+/* Fotka prilepená v zošite: trochu zažltnutá a vyblednutá, s kúskom starej lepiacej pásky */
+.clanok .dennik figure.dennik-foto { position: relative; max-width: 300px; padding: 8px 8px 4px; background: #f6eedb; box-shadow: 0 2px 8px rgba(60, 40, 10, 0.25), inset 0 0 18px rgba(150, 110, 40, 0.18); transform: rotate(-2deg); }
+.clanok .dennik figure.dennik-foto img { border-radius: 2px; filter: sepia(0.35) saturate(0.85) contrast(0.95) brightness(1.02); }
+.clanok .dennik figure.dennik-foto::before {
+  content: ""; position: absolute; top: -10px; left: 50%; width: 90px; height: 24px; margin-left: -45px;
+  background: rgba(235, 220, 175, 0.75); box-shadow: 0 1px 2px rgba(80, 60, 20, 0.15); transform: rotate(3deg);
+}
+.clanok .dennik figure.dennik-obrazok { max-width: 420px; }
+.clanok .dennik figure.dennik-obrazok img { border-radius: 6px; }
+.dennik figcaption { text-align: center; color: #6a5c45; }
+@media (max-width: 520px) {
+  .dennik { --dl: 30px; --dp: 14px; }
+}

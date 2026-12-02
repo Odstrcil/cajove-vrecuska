@@ -11,6 +11,7 @@ window.SEKCIE = [
 // pripíše navrch. Novinky sú upútavky: majú návštevníka zlákať, nie len oznámiť.
 // odkaz: stránka, na ktorú novinka vedie.
 window.NOVINKY = [
+  { datum: "2. 12. 2026", text: "Lodný denník plavčíka: poklad v lodnej kuchyni", odkaz: "zivot_zberatela_dennik_2026_12_01.html" },
   { datum: "1. 12. 2026", text: "Novembrová úroda: čo pribudlo za prvý mesiac", odkaz: "zivot_zberatela_obzretie_2026_11.html" },
   { datum: "1. 12. 2026", text: "Vianočné krabičky: domček, ktorý sa dá zavesiť na stromček", odkaz: "krabicky_vianocne.html" },
   { datum: "24. 11. 2026", text: "Jablko, ktoré dalo meno drahokamu aj zbrani", odkaz: "svet_caju_granatove_jablko.html" },

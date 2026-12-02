@@ -778,7 +778,12 @@ window.ZBIERKA = [
         na_obale: "„Black tea – delicate floral taste“ – čierny čaj s jemnou kvetinovou chuťou. Zadná strana je rovnaká ako pri Sir Winston 001.",
         priprava: "100 °C, 200 ml, 3–5 minút",
         rastliny: ["čajovník čínsky"],
-        poznamka: "Darjeeling (Dárdžiling) je mesto v indických Himalájach, slávne svojím čajom." }
+        poznamka: "Darjeeling (Dárdžiling) je mesto v indických Himalájach, slávne svojím čajom." },
+      { cislo: "003", nazov: "Superior Green Tea", preklad: "vynikajúci zelený čaj",
+        na_obale: "Tmavozelené vrecúško s bielym štítkom a pánom v cylindri v kruhu. Dole sila čaju „Strength: mild“ – jemný, tri lístky z piatich. Vzadu názov ešte raz a príprava v obrázkoch.",
+        priprava: "",
+        rastliny: ["čajovník čínsky"],
+        poznamka: "Čakal na mňa v kuchynke na schôdzi klubu dôchodcov, medzi obyčajnými čajmi. Bol ticho – musel som si ho nájsť sám. 🙂" }
     ]
   },
   {
@@ -1043,7 +1048,12 @@ window.ZBIERKA = [
         na_obale: "Svetlozelené vrecúško s citrónmi, limetkami a kvetmi, „Fruits · Flowers · Herbs“ (ovocie, kvety, byliny) a pečiatka „Caffeine free · Hibiscus free · All natural“ – bez kofeínu, bez ibišteka, všetko prírodné. Vzadu po anglicky, že je to osviežujúci „punč“ do letných koktailov aj do teplých nápojov. K vrecúšku patrí červená visačka „Infusions“ s QR kódom.",
         priprava: "100 °C, 5 minút",
         rastliny: ["citrón", "limetka"],
-        poznamka: "Rovnaký názov ako Basilur 004, no úplne iný čaj: 004 je čierny čaj s citrónom a limetkou, tento je bez kofeínu – čajovník v ňom nie je." }
+        poznamka: "Rovnaký názov ako Basilur 004, no úplne iný čaj: 004 je čierny čaj s citrónom a limetkou, tento je bez kofeínu – čajovník v ňom nie je." },
+      { cislo: "006", nazov: "Sweet Cherry", preklad: "sladká čerešňa",
+        na_obale: "Zlaté okraje, čerešne a biele kvety čerešne, „Ceylon Black Tea“. Vzadu po anglicky: čaj, ktorý z obyčajného dňa urobí malú oslavu. Zloženie: 100 % čistý cejlónsky čierny čaj a príchuť sladkej čerešne. K vrecúšku patrí zlatá visačka – vpredu „Black Tea“, vzadu QR kód.",
+        priprava: "100 °C",
+        rastliny: ["čajovník čínsky", "čerešňa"],
+        poznamka: "Z rovnakej série Magic Fruits ako Basilur 001 – 004. Doniesla mi ho kamarátka z klubu dôchodcov – plné a neotvorené." }
     ]
   },
   {

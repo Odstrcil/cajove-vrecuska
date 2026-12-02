@@ -328,7 +328,11 @@
       obr.alt = maly.alt;
       var fig = a.closest("figure");
       var cap = fig && fig.querySelector("figcaption");
-      popis.textContent = cap ? cap.textContent : maly.alt;
+      // Viac obrázkov pod jedným popisom (napr. „vľavo…, vpravo…“): ku každému patrí jeho vlastný opis.
+      var viac = fig && odkazy.filter(function (x) { return x.closest("figure") === fig; }).length > 1;
+      var text = (cap && !viac) ? cap.textContent : maly.alt;
+      // Obrázok je už zväčšený – veta „Kliknutím obrázok zväčšíte“ sem nepatrí.
+      popis.textContent = text.replace(/\s*Kliknutím[^.]*\./g, "").trim();
       pocitadlo.textContent = odkazy.length > 1 ? (aktualny + 1) + " / " + odkazy.length : "";
       spat.hidden = dalej.hidden = odkazy.length < 2;
     }
