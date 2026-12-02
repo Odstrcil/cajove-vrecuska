@@ -392,7 +392,22 @@ window.ZBIERKA = [
         na_obale: "Ružovofialové vrecúško s brusnicami a plodmi guarany, názov po slovensky aj po česky, „Ovocno-bylinný čaj aromatizovaný“. Vzadu príprava a výrobca: FYTOPHARMA, a. s., Malacky, www.fytopharma.sk.",
         priprava: "100 °C, 1/4 l, 6–8 minút",
         rastliny: ["brusnica", "guarana"],
-        poznamka: "Plody guarany vyzerajú ako malé oči – čierne semienko v bielom „bielku“ a červenej šupke. Rovnakú dvojicu „brusnica a guarana“ má Fytopharma aj vo vianočnej krabici Ovocno-bylinný mix, kde je šesť dvojíc ovocia a bylín." }
+        poznamka: "Plody guarany vyzerajú ako malé oči – čierne semienko v bielom „bielku“ a červenej šupke. Rovnakú dvojicu „brusnica a guarana“ má Fytopharma aj vo vianočnej krabici Ovocno-bylinný mix, kde je šesť dvojíc ovocia a bylín." },
+      { cislo: "005", nazov: "Mandarinka & Zázvor", preklad: "",
+        na_obale: "Oranžové vrecúško s mandarínkou a koreňom zázvoru, „Ovocno-bylinný čaj aromatizovaný“. Vzadu príprava v obrázkoch a výrobca: FYTOPHARMA, a. s., Malacky, www.fytopharma.sk.",
+        priprava: "100 °C, 1/4 l, 6–8 minút",
+        rastliny: ["mandarínka", "zázvor"],
+        poznamka: "Jedna zo šiestich dvojíc ovocia a bylín vo vianočnej krabici Fytopharma." },
+      { cislo: "006", nazov: "Hruška & Ginkgo", preklad: "",
+        na_obale: "Žlté vrecúško s rozkrojenou hruškou a listom ginka, „Ovocno-bylinný čaj aromatizovaný“. Vzadu príprava v obrázkoch a výrobca: FYTOPHARMA, a. s., Malacky, www.fytopharma.sk.",
+        priprava: "100 °C, 1/4 l, 6–8 minút",
+        rastliny: ["hruška", "ginko dvojlaločné"],
+        poznamka: "Nečakaná dvojica – kto by povedal, že hruška sa bude kamarátiť s ginkom? Aj táto dvojica je vo vianočnej krabici Fytopharma." },
+      { cislo: "007", nazov: "Jahoda & Echinacea", preklad: "",
+        na_obale: "Červené vrecúško s jahodami a ružovým kvetom echinacey, „Ovocno-bylinný čaj aromatizovaný“. Vzadu príprava v obrázkoch a výrobca: FYTOPHARMA, a. s., Malacky, www.fytopharma.sk.",
+        priprava: "100 °C, 1/4 l, 6–8 minút",
+        rastliny: ["jahoda", "echinacea"],
+        poznamka: "Jedna zo šiestich dvojíc ovocia a bylín vo vianočnej krabici Fytopharma." }
     ]
   },
   {
@@ -925,6 +940,21 @@ window.ZBIERKA = [
         na_obale: "Oranžové vrecúško, „Herbal infusion with orange flavour“ (bylinný nálev s pomarančovou príchuťou). Meno v rámčeku tlačeným písmom ako pri 004. Vzadu hodiny so 6 minútami.",
         priprava: "6 minút, 2 g",
         rastliny: ["rooibos", "pomaranč"],
+        poznamka: "" },
+      { cislo: "006", nazov: "Green Tea Lemon", preklad: "zelený čaj s citrónom",
+        na_obale: "Žlté vrecúško s modrým štítkom, meno v rámčeku tlačeným písmom ako pri 004. „Green Tea Infusion“, 1,75 g. Zadná strana je takmer rovnaká ako predná.",
+        priprava: "1,75 g",
+        rastliny: ["čajovník čínsky", "citrón"],
+        poznamka: "Ten istý čaj ako Lord Nelson 003, ale v novšom obale a s anglickým názvom namiesto nemeckého." },
+      { cislo: "007", nazov: "Kirsche-Joghurt – Cherry & Yogurt", preklad: "čerešňa a jogurt (nemecky, anglicky)",
+        na_obale: "Červené vrecúško s modrým štítkom. „Früchtetee aromatisiert – Cherry & Yogurt Flavour Infusion“ – aromatizovaný ovocný čaj s príchuťou čerešne a jogurtu, 3 g. Zadná strana je takmer rovnaká ako predná.",
+        priprava: "3 g",
+        rastliny: [],
+        poznamka: "Jogurt v čaji? Je tu len ako príchuť. Zloženie na vrecúšku nie je." },
+      { cislo: "008", nazov: "Green Tea Jasmine", preklad: "zelený čaj s jazmínom",
+        na_obale: "Krémové vrecúško s modrým štítkom. „Green Tea Infusion“, 1,75 g. Zadná strana je takmer rovnaká ako predná.",
+        priprava: "1,75 g",
+        rastliny: ["čajovník čínsky", "jazmín"],
         poznamka: "" }
     ]
   },
@@ -1008,7 +1038,12 @@ window.ZBIERKA = [
         na_obale: "Zlaté okraje, citróny a limetky.",
         priprava: "100 °C, 5 minút",
         rastliny: ["čajovník čínsky", "citrón", "limetka"],
-        poznamka: "" }
+        poznamka: "" },
+      { cislo: "005", nazov: "Fruity Fusions – Lemon & Lime", preklad: "ovocné spojenia – citrón a limetka",
+        na_obale: "Svetlozelené vrecúško s citrónmi, limetkami a kvetmi, „Fruits · Flowers · Herbs“ (ovocie, kvety, byliny) a pečiatka „Caffeine free · Hibiscus free · All natural“ – bez kofeínu, bez ibišteka, všetko prírodné. Vzadu po anglicky, že je to osviežujúci „punč“ do letných koktailov aj do teplých nápojov. K vrecúšku patrí červená visačka „Infusions“ s QR kódom.",
+        priprava: "100 °C, 5 minút",
+        rastliny: ["citrón", "limetka"],
+        poznamka: "Rovnaký názov ako Basilur 004, no úplne iný čaj: 004 je čierny čaj s citrónom a limetkou, tento je bez kofeínu – čajovník v ňom nie je." }
     ]
   },
   {
@@ -1221,7 +1256,12 @@ window.ZBIERKA = [
         na_obale: "Biele vrecúško so zeleným pásom, „6 účinných bylín“. Vzadu „Vychutnajte si Popradský bylinný čaj v pokoji a oddýchnite si pri vašej obľúbenej šálke.“",
         priprava: "100 °C, 8–10 minút",
         rastliny: ["tymián", "šalvia", "rumanček kamilkový", "zázvor", "škorica", "baza čierna"],
-        poznamka: "Dar od kamarátov šermiarov." }
+        poznamka: "Dar od kamarátov šermiarov." },
+      { cislo: "022", skupina: "Zlatý čaj", nazov: "Zlatý čaj – čierny čaj porciovaný", preklad: "",
+        na_obale: "Biele vrecúško s hnedou plachetnicou na vlnách a nápisom „Zlatý čaj“ ozdobným písmom. Vzadu vetvička a príprava: „Nové vrecúško čaju vložíme do nahriatej šálky alebo kanvice a zalejeme 200 – 300 ml horúcej vody. Pre dosiahnutie najlepších chuťových vlastností necháme lúhovať 2 – 4 minúty. Čaj môžeme osladiť cukrom, medom a prichutiť citrónom alebo mliekom.“",
+        priprava: "200–300 ml, 2–4 minúty",
+        rastliny: ["čajovník čínsky"],
+        poznamka: "Meno Popradský na vrecúšku nie je. Rovnaký znak a nápis má však krabička Zlatý čaj od Popradského – tá je tmavohnedá, vrecúško biele. Slovo „porciovaný“ naznačuje, že mohlo byť určené pre reštaurácie a hotely, isté to však nie je." }
     ]
   },
   {
@@ -1477,6 +1517,16 @@ window.ZBIERKA = [
         na_obale: "Svetlozelené vrecúško s kvetmi bazy a citrónom.",
         priprava: "100 °C, 5–8 minút",
         rastliny: ["baza čierna", "citrón"],
+        poznamka: "" },
+      { cislo: "051", skupina: "World of Fruits v drevenej debničke", nazov: "Ginger & Orange", preklad: "zázvor a pomaranč – ovocný čaj s príchuťou",
+        na_obale: "Vpredu pomaranče a koreň zázvoru v debničke pod modrou oblohou. Vzadu oranžové s obrázkami prípravy.",
+        priprava: "100 °C, 5–8 minút",
+        rastliny: ["zázvor", "pomaranč"],
+        poznamka: "" },
+      { cislo: "052", skupina: "World of Fruits v drevenej debničke", nazov: "Raspberry", preklad: "malina – ovocný čaj s príchuťou",
+        na_obale: "Vpredu maliny v debničke pod modrou oblohou. Vzadu fialové s obrázkami prípravy.",
+        priprava: "100 °C, 8 minút",
+        rastliny: ["malina"],
         poznamka: "" }
     ]
   },
@@ -1529,6 +1579,41 @@ window.ZBIERKA = [
         priprava: "5–8 minút, 2,5 g",
         rastliny: [],
         poznamka: "70 % ovocia, ale ktorého, napísané nie je – lesné ovocie je tu aróma. Z výletu do Spišskej Kapituly (október 2026)." }
+    ]
+  },
+  {
+    id: "jones", nazov: "Jones",
+    o_firme: "Cejlónsky čaj zo Srí Lanky od firmy A. F. Jones Exporters (Ceylon). Vianočné vrecúška Winter Warmer bývajú v krabičke v tvare domčeka, ktorý sa dá zavesiť na stromček.",
+    odkaz: { text: "Vianočné krabičky – domček Jones", subor: "krabicky_vianocne.html" },
+    vrecuska: [
+      { cislo: "001", nazov: "Winter Warmer – Black Tea", preklad: "zimný ohrievač – čierny čaj",
+        na_obale: "Vpredu zasnežené mestečko, snehuliak a vianočný stromček. Vzadu červené s logom Jones a obrázkami prípravy – nadpis je po slovensky aj po anglicky: „Spôsob parenia / Brewing instructions“. K vrecúšku patrí červená visačka s logom.",
+        priprava: "100 °C, 220 ml, 3–5 minút",
+        rastliny: ["čajovník čínsky"],
+        poznamka: "" }
+    ]
+  },
+  {
+    id: "billa", nazov: "Billa",
+    o_firme: "Vlastná značka obchodov Billa, rad „naše BIO“. Texty na vrecúšku sú po česky aj po slovensky.",
+    vrecuska: [
+      { cislo: "001", nazov: "naše BIO Černý čaj – Čierny čaj", preklad: "bio čierny čaj (česky a slovensky)",
+        na_obale: "Papierové vrecúško. Vpredu sklenená kanvička s čajom a nápis po česky „Černý čaj“, vzadu po slovensky „Čierny čaj“ a návod na použitie v obrázkoch. Na visačke je z oboch strán logo Billa naše BIO.",
+        priprava: "250 ml, 100 °C, 3–5 minút",
+        rastliny: ["čajovník čínsky"],
+        poznamka: "" }
+    ]
+  },
+  {
+    id: "franck", nazov: "Franck",
+    o_firme: "Chorvátska firma zo Záhrebu. Podľa jej histórie ju v roku 1892 založila ako pobočku nemecká rodinná firma Heinrich Franck Söhne, ktorá vyrábala kávovinu z čakanky. Dnes robí kávu aj čaj. Texty na vrecúšku sú po chorvátsky a anglicky.",
+    vrecuska: [
+      { cislo: "001", nazov: "Jagoda & Vanilija – Strawberry & Vanilla", preklad: "jahoda a vanilka (chorvátsky, anglicky)",
+        na_obale: "Vpredu jahody a žltý kvet vanilky so strukom, „okus“ (chuť) a „dodir voća“ (dotyk ovocia), 2,75 g. Vzadu po anglicky a pod ikonkami po chorvátsky: „Ne sadrži kofein“ – neobsahuje kofeín, a „Izvrstan i ohlađen“ – výborný aj vychladený.",
+        priprava: "100 °C, 5–8 minút, 2,75 g",
+        rastliny: ["jahoda", "vanilka voňavá"],
+        poznamka: "Pri kvete vanilky na obale si spomeňte na Edmonda – chlapca, ktorý naučil svet vanilku opeľovať.",
+        odkaz: { text: "Chlapec, ktorý naučil svet pestovať vanilku", subor: "svet_caju_vanilka_vonava.html#edmond" } }
     ]
   }
 ];
