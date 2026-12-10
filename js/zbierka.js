@@ -656,7 +656,7 @@ window.ZBIERKA = [
     o_firme: "Čaj z Egypta. Arabské „el arosa“ znamená nevesta.",
     vrecuska: [
       { cislo: "001", nazov: "El Arosa Tea – Premium Black Tea", preklad: "prémiový čierny čaj",
-        na_obale: "Biele fóliové vrecúško so zlatým nápisom – na oboch stranách rovnakým.",
+        na_obale: "Biele fóliové vrecúško so zlatým nápisom – na oboch stranách rovnakým. Zato visačka je dvojjazyčná: žltá s červenými rohmi a zeleným lístkom, vpredu „El Arosa Tea – Premium Tea“ latinkou, vzadu to isté arabsky („šáj al-arúsa“ – čaj El Arosa, „šáj fáchir“ – prémiový čaj).",
         priprava: "",
         rastliny: ["čajovník čínsky"],
         poznamka: "Darček z Egypta (2026)." }
