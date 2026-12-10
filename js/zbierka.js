@@ -780,7 +780,7 @@ window.ZBIERKA = [
         rastliny: ["čajovník čínsky"],
         poznamka: "Darjeeling (Dárdžiling) je mesto v indických Himalájach, slávne svojím čajom." },
       { cislo: "003", nazov: "Superior Green Tea", preklad: "vynikajúci zelený čaj",
-        na_obale: "Tmavozelené vrecúško s bielym štítkom a pánom v cylindri v kruhu. Dole sila čaju „Strength: mild“ – jemný, tri lístky z piatich. Vzadu názov ešte raz a príprava v obrázkoch.",
+        na_obale: "Tmavozelené vrecúško s bielym štítkom a pánom v cylindri v kruhu. Pod štítkom zlatý podpis „Sir Winston“. Dole sila čaju „Strength: mild“ – jemný, tri lístky z piatich. Vzadu názov ešte raz a príprava v obrázkoch.",
         priprava: "",
         rastliny: ["čajovník čínsky"],
         poznamka: "Čakal na mňa v kuchynke na schôdzi klubu dôchodcov, medzi obyčajnými čajmi. Bol ticho – musel som si ho nájsť sám. 🙂" }
