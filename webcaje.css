@@ -1052,3 +1052,9 @@ html { scroll-padding-top: 115px; }
 @media (max-width: 520px) {
   .dennik { --dl: 30px; --dp: 14px; }
 }
+/* Rad malých vrecúšok pod zápisom (2. zápis plavčíka – okienka adventného kalendára) */
+.okienka-rad { list-style: none; padding: 0 !important; margin: 16px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.okienka-rad li { margin: 0; }
+.okienka-rad a { display: block; text-align: center; text-decoration: none; font-size: 0.85em; line-height: 1.3; }
+.okienka-rad img { display: block; width: 100%; height: auto; aspect-ratio: 300 / 320; object-fit: contain; margin-bottom: 4px; }
+@media (max-width: 600px) { .okienka-rad { gap: 8px; } .okienka-rad a { font-size: 0.75em; } }
