@@ -36,8 +36,9 @@ window.KALENDAR = [
   {
     den: 15, mesiac: 12, rok: null,
     nazov: "Deň čaju v krajinách, kde čaj rastie",
-    popis: "Od roku 2005 si ho pripomínajú najmä krajiny, kde sa čaj pestuje, napríklad India, Srí Lanka či Nepál.",
-    priblizne: false, vlastny: false, druh: "sviatok"
+    popis: "Pamätný deň ľudí, ktorí čaj pestujú a oberajú. V roku 2005 sa v Naí Dillí prihlásilo k spoločnému vyhláseniu jedenásť čajových krajín, medzi nimi India, Srí Lanka či Nepál.",
+    priblizne: false, vlastny: false, druh: "sviatok",
+    odkaz: "svet_caju_den_caju.html", odkaz_text: "Deň čaju, ktorý patrí oberačom"
   },
   {
     den: 16, mesiac: 12, rok: 1773,
