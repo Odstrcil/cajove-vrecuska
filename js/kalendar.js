@@ -44,7 +44,8 @@ window.KALENDAR = [
     den: 16, mesiac: 12, rok: 1773,
     nazov: "Bostonské pitie čaju",
     popis: "Americkí osadníci na protest proti britským daniam vysypali do bostonského prístavu stovky truhlíc čaju. Udalosť patrí k začiatkom americkej revolúcie.",
-    priblizne: false, vlastny: false, druh: "historia"
+    priblizne: false, vlastny: false, druh: "historia",
+    odkaz: "svet_caju_boston.html", odkaz_text: "Mimoriadne vydanie: Čaj v mori!"
   }
   // Náš sviatok – stránka prvý raz vyšla na internete 8. 11. 2026
   ,{

@@ -219,7 +219,14 @@
       nazov.appendChild(znacka);
       nazov.appendChild(document.createTextNode(" "));
     }
-    nazov.appendChild(document.createTextNode(o.udalost.nazov));
+    // ak má deň vlastný článok, názov je odkaz naň
+    if (o.udalost.odkaz) {
+      var naClanok = el("a", null, o.udalost.nazov);
+      naClanok.href = o.udalost.odkaz;
+      nazov.appendChild(naClanok);
+    } else {
+      nazov.appendChild(document.createTextNode(o.udalost.nazov));
+    }
     riadok.appendChild(nazov);
     dalsie.appendChild(riadok);
     box.appendChild(dalsie);
