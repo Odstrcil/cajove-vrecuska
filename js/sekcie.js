@@ -11,6 +11,7 @@ window.SEKCIE = [
 // pripíše navrch. Novinky sú upútavky: majú návštevníka zlákať, nie len oznámiť.
 // odkaz: stránka, na ktorú novinka vedie.
 window.NOVINKY = [
+  { datum: "19. 12. 2026", text: "Nová rastlina: zázvor – ďumbier, libra za ovcu a perníkoví panáčikovia", odkaz: "svet_caju_zazvor.html" },
   { datum: "17. 12. 2026", text: "Pohár plný čajov a pečivo, ktoré neprezradili ani za hus", odkaz: "zivot_zberatela_skalica.html" },
   { datum: "16. 12. 2026", text: "Mimoriadne vydanie! V Bostone je prístav plný čaju", odkaz: "svet_caju_boston.html" },
   { datum: "15. 12. 2026", text: "Kto obral váš čaj? Aj on má svoj deň", odkaz: "svet_caju_den_caju.html" },

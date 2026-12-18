@@ -1734,5 +1734,6 @@ window.RASTLINY_STRANKY = {
   "mäta pieporná": "svet_caju_mata_pieporna.html",
   "vanilka voňavá": "svet_caju_vanilka_vonava.html",
   "ibištek": "svet_caju_ibistek_sudansky.html",
-  "granátové jablko": "svet_caju_granatove_jablko.html"
+  "granátové jablko": "svet_caju_granatove_jablko.html",
+  "zázvor": "svet_caju_zazvor.html"
 };

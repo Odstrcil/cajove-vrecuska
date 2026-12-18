@@ -683,6 +683,8 @@ html { scroll-padding-top: 115px; }
 .galeria li { margin: 0; }
 .galeria img { border-radius: 8px; aspect-ratio: 1; object-fit: cover; }
 .galeria-vysoke img { aspect-ratio: 3 / 4; }
+.galeria-s-popisom { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
+.galeria-s-popisom span { display: block; text-align: center; font-size: 0.85em; margin-top: 4px; color: var(--text-jemny); }
 .clanok figure.video video { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto; border-radius: 8px; background: #222; }
 .clanok figure.video figcaption { text-align: center; }
 
