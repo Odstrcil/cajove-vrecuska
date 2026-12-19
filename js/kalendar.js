@@ -14,11 +14,29 @@ window.KALENDAR = [
     odkaz: "svet_caju_lipton.html#thomas", odkaz_text: "Príbeh Thomasa Liptona"
   },
   {
+    den: 12, mesiac: 1, rok: 1946,
+    nazov: "Orwell a jedenásť pravidiel čaju",
+    popis: "George Orwell, autor kníh Zvieracia farma a 1984, uverejnil v londýnskych novinách jedenásť rád, ako pripraviť dokonalý čaj. Viete, ako znie tá posledná?",
+    priblizne: false, vlastny: false, druh: "osobnost"
+  },
+  {
     den: 23, mesiac: 1, rok: 1843,
     nazov: "Narodila sa kocka cukru",
     popis: "Jakub Kryštof Rad, riaditeľ cukrovaru v Dačiciach na Morave, dostal patent na lis na kocky cukru. Predával ich ako „čajový cukor“. Podľa rozprávania ho k tomu priviedla manželka, ktorá sa porezala pri sekaní cukrovej homole.",
     priblizne: false, vlastny: false, druh: "predmet",
     odkaz: "svet_caju_cukor.html#kocka", odkaz_text: "Cukor v šálke čaju"
+  },
+  {
+    den: 18, mesiac: 1, rok: 1946,
+    nazov: "Do kín prišli Harveyho dievčatá",
+    popis: "V amerických kinách mal premiéru film „The Harvey Girls“ s Judy Garlandovou. Rozpráva o čašníčkach, ktoré obsluhovali v jedálňach pri železnici na Divokom západe. Hovorí sa, že mali tajný kód: podľa toho, ako položili šálku, vedela kolegyňa, či naliať kávu, horúci čaj, ľadový čaj alebo mlieko.",
+    priblizne: false, vlastny: false, druh: "historia"
+  },
+  {
+    den: 9, mesiac: 2, rok: 1901,
+    nazov: "Zomrel Fred Harvey",
+    popis: "Zomrel Fred Harvey, muž, ktorý na Divokom západe otvoril sieť jedální pri železnici. Od roku 1883 v nich obsluhovali čašníčky, ktorým sa hovorilo Harveyho dievčatá. Vraveli o ňom, že dal západu jedlo aj manželky.",
+    priblizne: false, vlastny: false, druh: "osobnost"
   },
   {
     den: 21, mesiac: 5, rok: null,
