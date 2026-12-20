@@ -24,7 +24,8 @@ window.KALENDAR = [
     den: 12, mesiac: 1, rok: 1946,
     nazov: "Orwell a jedenásť pravidiel čaju",
     popis: "George Orwell, autor kníh Zvieracia farma a 1984, uverejnil v londýnskych novinách jedenásť rád, ako pripraviť dokonalý čaj. Viete, ako znie tá posledná?",
-    priblizne: false, vlastny: false, druh: "osobnost"
+    priblizne: false, vlastny: false, druh: "osobnost",
+    odkaz: "svet_caju_orwell.html", odkaz_text: "Jedenásť pravidiel pána Orwella", odkaz_od: "2027-01-12"   // odkaz sa ukáže až 12. 1. 2027 (dátum zverejnenia)
   },
   {
     den: 23, mesiac: 1, rok: 1843,
@@ -99,3 +100,11 @@ window.KALENDAR_DRUHY = {
   predmet:  { znacka: "🫖", nazov: "predmet a vynález" },
   vlastny:  { znacka: "⭐", nazov: "náš vlastný sviatok" }
 };
+// Dátum zverejnenia (pomocník je v sekcie.js): deň s od: sa ukáže až v ten deň,
+// odkaz s odkaz_od: sa pridá až v ten deň (dovtedy je deň v kalendári len ako upútavka).
+if (window.ZVEREJNI) {
+  window.KALENDAR = window.ZVEREJNI(window.KALENDAR);
+  window.KALENDAR.forEach(function (u) {
+    if (u.odkaz_od && !window.ZVEREJNENE(u.odkaz_od)) { delete u.odkaz; delete u.odkaz_text; }
+  });
+}

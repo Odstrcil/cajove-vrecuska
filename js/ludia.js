@@ -20,7 +20,9 @@
       SK = ["Pohár plný čajov a konvička s piestom", "zivot_zberatela_skalica.html"],
       MT = ["Mikulášova truhlica s okienkami", "zivot_zberatela_dennik_2026_12_08.html"],
       VK = ["Vianočné krabičky", "krabicky_vianocne.html"],
-      J = ["Domček, ktorý si nemohli vziať domov", "svet_caju_jones.html"];     // ide na internet s Jonesom 21. 12. 2026
+      J = ["Domček, ktorý si nemohli vziať domov", "svet_caju_jones.html"],     // ide na internet s Jonesom 21. 12. 2026
+      O = ["Jedenásť pravidiel pána Orwella", "svet_caju_orwell.html", "2027-01-12"],   // tretí údaj = dátum zverejnenia odkazu
+      P3 = ["Tretie pristátie v prístave Meinl", "zivot_zberatela_dennik_2026_12_18.html", "2026-12-22"];
   function F(id, nazov) { return ["Vrecúška " + nazov, "moja_zbierka_firma.html?firma=" + id]; }
 
   window.LUDIA_SKUPINY = {
@@ -58,7 +60,7 @@
     { t: "ludia", m: "Rad, Jakub Kryštof", k: "Rad", p: true, r: 1799, v: "riaditeľ cukrovaru v Dačiciach (1799 – 1871), vynálezca kocky cukru", o: [C] },
     { t: "ludia", m: "Albius, Edmond", k: "Albius", p: true, r: 1829, v: "chlapec z ostrova Réunion (1829 – 1880), naučil svet opeľovať vanilku", o: [V] },
     { t: "ludia", m: "Lipton, Thomas", k: "Lipton", p: true, r: 1848, v: "škótsky obchodník s čajom (1848 – 1931)", o: [L, F("lipton", "Lipton")] },
-    { t: "ludia", m: "Meinl, Julius", k: "Meinl", r: 1862, v: "viedenský obchodník, jeho firma je z roku 1862", o: [F("julius_meinl", "Julius Meinl"), S] },
+    { t: "ludia", m: "Meinl, Julius", k: "Meinl", r: 1862, v: "viedenský obchodník, jeho firma je z roku 1862", o: [F("julius_meinl", "Julius Meinl"), S, P3] },
     { t: "ludia", m: "Eilles, Joseph", k: "Eilles", r: 1873, v: "mníchovský obchodník, podľa firmy založil značku Eilles v roku 1873", o: [F("eilles", "Eilles")] },
     { t: "ludia", m: "Meßmer, Eduard", k: "Messmer", r: 1852, v: "nemecký obchodník, v roku 1852 otvoril v Baden-Badene obchod s čajom", o: [F("messmer", "Meßmer")] },
     { t: "ludia", m: "Harney, John", k: "Harney", r: 1970, v: "americký majster miešania čajov, v roku 1970 založil Harney & Sons", o: [F("harney_and_sons", "Harney & Sons")] },
@@ -67,7 +69,7 @@
     { t: "ludia", m: "Johnson, Samuel", k: "Johnson", r: 1709, v: "anglický spisovateľ (1709 – 1784), autor slovníka angličtiny", o: [CI] },
     { t: "ludia", m: "Boswell, James", k: "Boswell", r: 1740, v: "škótsky spisovateľ (1740 – 1795), životopisec Samuela Johnsona", o: [CI] },
     { t: "ludia", m: "Smith, Sydney", k: "Smith", r: 1771, v: "anglický kňaz a spisovateľ (1771 – 1845), známy svojím vtipom", o: [CI] },
-    { t: "ludia", m: "Orwell, George", k: "Orwell", r: 1903, v: "anglický spisovateľ (1903 – 1950), autor kníh Zvieracia farma a 1984", o: [CI] },
+    { t: "ludia", m: "Orwell, George", k: "Orwell", p: "2027-01-12", r: 1903, v: "anglický spisovateľ (1903 – 1950), autor kníh Zvieracia farma a 1984", o: [O, CI] },   // zelený riadok až od 12. 1. 2027
     { t: "ludia", m: "Lewis, C. S.", k: "Lewis", r: 1898, v: "britský spisovateľ (1898 – 1963), autor Letopisov Narnie", o: [CI] },
     { t: "ludia", m: "Hooper, Walter", k: "Hooper", r: 1931, v: "americký spisovateľ (1931 – 2020), tajomník a priateľ C. S. Lewisa", o: [CI] },
     { t: "ludia", m: "Pinero, Arthur Wing", k: "Pinero", r: 1855, v: "anglický divadelný autor (1855 – 1934)", o: [CI] },
@@ -82,6 +84,13 @@
     { t: "ludia", m: "Jones, Dennis a Alan", k: "Jones Dennis", p: true, r: null, v: "synovia A. F. Jonesa, spolu s otcom viedli čajovú firmu", o: [J] },
     { t: "ludia", m: "Fernando, Merrill J.", k: "Fernando Merrill", p: true, r: 1930, v: "srílanský ochutnávač čaju (1930 – 2023), zakladateľ čaju Dilmah", o: [J] },
     { t: "ludia", m: "Fernando, Dilhan a Malik", k: "Fernando Dilhan", r: null, v: "synovia Merrilla Fernanda, z ich mien vzniklo meno Dilmah", o: [J] },
+    // doplnené 20. 12. 2026 – plavčík v prístave Meinl
+    { t: "ludia", m: "Kolschitzky, Georg Franz", od: "2026-12-22", k: "Kolschitzky", p: true, r: 1640, v: "posol pri obliehaní Viedne (1640 – 1694), podľa legendy otvoril prvú kaviareň", o: [P3] },
+    { t: "ludia", m: "Diodato, Johannes", od: "2026-12-22", k: "Diodato", r: 1685, v: "arménsky obchodník, v roku 1685 otvoril vo Viedni kaviareň", o: [P3] },
+    { t: "ludia", m: "Thun, Matteo", od: "2026-12-22", k: "Thun", r: 1952, v: "taliansky dizajnér (nar. 1952), v roku 2004 zjednodušil logo Julius Meinl na červenú siluetu", o: [P3] },
+    // ide na internet s Orwellom 12. 1. 2027
+    { t: "ludia", m: "Fisher, Ronald", od: "2027-01-12", k: "Fisher", r: 1890, v: "britský štatistik (1890 – 1962), skúšal ochutnávanie čaju na ôsmich šálkach", o: [O] },
+    { t: "ludia", m: "Bristolová, Muriel", od: "2027-01-12", k: "Bristolova", r: 1888, v: "britská vedkyňa (1888 – 1950), spoznala, čo sa nalialo prvé: čaj či mlieko", o: [O] },
 
     // ---- Autori kníh a kresieb ----
     { t: "autori", m: "Roussin, Antoine", k: "Roussin", r: 1819, v: "litograf z ostrova Réunion (1819 – 1894), nakreslil Edmonda", o: [V] },
@@ -100,6 +109,7 @@
     { t: "autori", m: "Drahošová, Viera", k: "Drahosova", r: null, v: "spoluautorka článku Záhorského múzea o skalickom zázvorníku", o: [SK] },
     { t: "autori", m: "Kunec, Patrik", k: "Kunec", r: null, v: "autor fotografie skalického Kostola Najsvätejšej Trojice", o: [SK] },
 
+    { t: "autori", m: "Binder, Joseph", od: "2026-12-22", k: "Binder", r: 1898, v: "viedenský grafik (1898 – 1972), v roku 1924 nakreslil chlapca s fezom pre Julius Meinl", o: [P3] },
 
     // ---- Postavy z mýtov, Biblie a rozprávok ----
     { t: "postavy", m: "Hádes", k: "Hades", v: "grécky boh podsvetia", o: [G, M] },
@@ -122,4 +132,13 @@
     { t: "caj", m: "Sir Winston", k: "Sir Winston", v: "meno značky čaju; na logu je pán v cylindri", o: [F("sir_winston", "Sir Winston Tea")] },
     { t: "caj", m: "Pickwick", k: "Pickwick", v: "meno značky čaju podľa pána Pickwicka z románu Charlesa Dickensa", o: [F("pickwick", "Pickwick")] }
   ];
+  // Dátum zverejnenia (pomocník je v sekcie.js): riadok s od: sa ukáže až v ten deň,
+  // odkaz s tretím údajom (dátum) tiež, a p: "RRRR-MM-DD" znamená zelený riadok až od toho dňa.
+  if (window.ZVEREJNI) {
+    window.LUDIA = window.ZVEREJNI(window.LUDIA);
+    window.LUDIA.forEach(function (x) {
+      if (typeof x.p === "string") x.p = window.ZVEREJNENE(x.p);
+      if (x.o) x.o = x.o.filter(function (a) { return window.ZVEREJNENE(a[2]); });
+    });
+  }
 })();

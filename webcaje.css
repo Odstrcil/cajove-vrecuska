@@ -1049,8 +1049,26 @@ html { scroll-padding-top: 115px; }
   background: rgba(235, 220, 175, 0.75); box-shadow: 0 1px 2px rgba(80, 60, 20, 0.15); transform: rotate(3deg);
 }
 .clanok .dennik figure.dennik-obrazok { max-width: 420px; }
+.clanok .dennik figure.dennik-foto.dennik-foto-siroka { max-width: 460px; transform: rotate(1deg); }
 .clanok .dennik figure.dennik-obrazok img { border-radius: 6px; }
 .dennik figcaption { text-align: center; color: #6a5c45; }
+/* Lístok z lodnej knižnice vlepený do zošita (legenda, história) – iný papier, knižné písmo, bez linajok */
+.clanok .dennik .dennik-listok {
+  position: relative; margin: 14px 4px calc(var(--riadok) + 6px); padding: 22px 22px 8px;
+  background: #fbf7ec; border: 1px solid #d6c69c; border-radius: 2px;
+  box-shadow: 0 3px 10px rgba(70, 50, 15, 0.22), inset 0 0 0 5px #fbf7ec, inset 0 0 0 6px rgba(140, 105, 45, 0.35), inset 0 0 30px rgba(160, 120, 50, 0.10);
+  transform: rotate(0.7deg); font-family: Georgia, "Times New Roman", serif; color: #3b3328;
+}
+.clanok .dennik .dennik-listok::before, .clanok .dennik .dennik-listok::after {
+  content: ""; position: absolute; top: -9px; width: 70px; height: 20px;
+  background: rgba(235, 220, 175, 0.8); box-shadow: 0 1px 2px rgba(80, 60, 20, 0.15);
+}
+.clanok .dennik .dennik-listok::before { left: 18px; transform: rotate(-6deg); }
+.clanok .dennik .dennik-listok::after { right: 18px; transform: rotate(5deg); }
+.dennik .dennik-listok p { margin: 0 0 0.9em; padding: 0; line-height: 1.6; background: none; font-size: 0.97em; }
+.dennik .dennik-listok p.listok-nadpis { font-variant: small-caps; letter-spacing: 0.04em; font-size: 1.08em; text-align: center; color: #5a4524; border-bottom: 1px solid rgba(140, 105, 45, 0.35); padding-bottom: 6px; }
+.clanok .dennik .dennik-listok figure { max-width: 420px; margin: 0 auto 1em; }
+.clanok .dennik .dennik-listok figure img { border-radius: 2px; filter: sepia(0.15); }
 @media (max-width: 520px) {
   .dennik { --dl: 30px; --dp: 14px; }
 }
@@ -1070,3 +1088,22 @@ html { scroll-padding-top: 115px; }
 .sucha-historia li b { color: var(--zelena); }
 .sucha-historia .sucha-pozn { font-size: 0.85em; color: var(--text-jemny); }
 @media (max-width: 600px) { .sucha-historia li { grid-template-columns: 5.5em 1fr; } }
+/* Dve fotky v denníku cez seba: celok dole, detail navrchu (tácka Meinl) */
+.clanok .dennik .dennik-dvojica { max-width: 440px; margin: 0 auto var(--riadok); padding-top: 6px; }
+.clanok .dennik .dennik-dvojica figure.dennik-foto { width: 68%; max-width: none; margin: 0; }
+.clanok .dennik .dennik-dvojica figure.dvojica-spodna { margin-left: auto; transform: rotate(3deg); z-index: 1; }
+.clanok .dennik .dennik-dvojica figure.dvojica-vrchna { margin: -20% 0 0 0; transform: rotate(-2.5deg); z-index: 2; }
+@media (max-width: 560px) {
+  .clanok .dennik .dennik-dvojica figure.dennik-foto { width: 86%; }
+  .clanok .dennik .dennik-dvojica figure.dvojica-vrchna { margin-top: -16%; }
+}
+/* Dátum zverejnenia: karta s data-od sa ukáže až v ten deň (triedu zverejnene pridá sekcie.js) */
+[data-od]:not(.zverejnene) { display: none !important; }
+.nahlad-lista { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000; padding: 8px 12px; background: #fff3c4; border-top: 2px solid #d9b23a; color: #3b3328; text-align: center; font-size: 0.95em; box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15); }
+.nahlad-lista a { margin-left: 10px; font-weight: bold; }
+/* Čakáreň (cakaren.html) – zoznam schovaných článkov s dátumom zverejnenia */
+.cakaren-zoznam { list-style: none; padding: 0 !important; }
+.cakaren-zoznam li { margin: 0 0 16px; padding: 12px 16px 4px; background: #fffaf0; border: 1px solid #e2d3a8; border-left: 5px solid #d9b23a; border-radius: 6px; }
+.cakaren-zoznam li.cakaren-svieti { border-left-color: var(--zelena); opacity: 0.75; }
+.cakaren-zoznam p { margin: 0 0 8px; }
+.cakaren-nadpis { font-size: 1.1em; font-weight: bold; }

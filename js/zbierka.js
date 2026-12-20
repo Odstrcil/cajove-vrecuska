@@ -1,3 +1,34 @@
+// ---- Dátum zverejnenia – kópia pomocníka zo sekcie.js (pre vrecko.html, ktoré sekcie.js nenačítava) ----
+// Hotový článok môže byť na internete vopred, ale schovaný. Riadok s od: "RRRR-MM-DD"
+// (v novinkách, kalendári, zozname ľudí, zbierke) sa ukáže až v ten deň; karta článku
+// v HTML dostane data-od="RRRR-MM-DD". Prehľad všetkého, čo čaká: cakaren.html.
+// Náhľad do budúcnosti: k adrese pridať ?nahlad=2026-12-22 (platí, kým sa nezavrie okno),
+// koniec náhľadu: ?nahlad=koniec
+(function () {
+  if (window.ZVEREJNENE) return;
+  var nahlad = null;
+  try {
+    var m = location.search.match(/[?&]nahlad=(\d{4}-\d{2}-\d{2}|koniec)/);
+    if (m) { if (m[1] === "koniec") sessionStorage.removeItem("nahlad"); else sessionStorage.setItem("nahlad", m[1]); }
+    nahlad = sessionStorage.getItem("nahlad");
+  } catch (e) {}
+  var d = new Date();
+  var dnes = nahlad || (d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2));
+  window.ZVEREJNENE = function (od) { return !od || String(od) <= dnes; };
+  window.ZVEREJNI = function (pole) { return (pole || []).filter(function (x) { return window.ZVEREJNENE(x && x.od); }); };
+  window.NAHLAD_DATUM = nahlad;
+  document.addEventListener("DOMContentLoaded", function () {
+    var e = document.querySelectorAll("[data-od]");
+    for (var i = 0; i < e.length; i++) if (window.ZVEREJNENE(e[i].getAttribute("data-od"))) e[i].classList.add("zverejnene");
+    if (nahlad) {
+      var p = nahlad.split("-"), b = document.createElement("div");
+      b.className = "nahlad-lista";
+      b.innerHTML = "🔔 Náhľad: stránka sa tvári, že je " + (+p[2]) + ". " + (+p[1]) + ". " + p[0] + ". <a href=\"?nahlad=koniec\">Koniec náhľadu</a>";
+      document.body.appendChild(b);
+    }
+  });
+})();
+
 // Moja zbierka – zoznam firiem a ich vrecúšok.
 // Firmy sa na stránke zoradia podľa abecedy samy, poradie tu nevadí.
 // Vrecúška vo firme sa číslujú od 001; nové vrecúško dostane ďalšie číslo a pridá sa na koniec.
@@ -778,7 +809,13 @@ window.ZBIERKA = [
         na_obale: "Sivé pásy po okrajoch, vpredu biele pole s akvarelom broskýň a nápis „Flavoured White Tea“ (ochutený biely čaj). Vzadu zloženie a návod po anglicky.",
         priprava: "80 °C, 2–4 minúty, 1,75 g",
         rastliny: ["čajovník čínsky", "jablko", "sladké drievko", "broskyňa"],
-        poznamka: "Zloženie: biely čaj 56 %, kúsky jablka, arómy, koreň sladkého drievka a granulky z broskyne – tých je len 0,1 %. Biely čaj sa zalieva vodou len 80-stupňovou. Z raňajok v hoteli v Tatrách (október 2026)." }
+        poznamka: "Zloženie: biely čaj 56 %, kúsky jablka, arómy, koreň sladkého drievka a granulky z broskyne – tých je len 0,1 %. Biely čaj sa zalieva vodou len 80-stupňovou. Z raňajok v hoteli v Tatrách (október 2026)." },
+      { cislo: "006", od: "2026-12-22", nazov: "Organic Fruit Symphony – Bio Früchtereigen – Фруктовая симфония", preklad: "bio ovocná symfónia (anglicky, nemecky, rusky)",
+        na_obale: "Rovnaké malé balenie ako Julius Meinl 003: kartónové puzdro s oválnym okienkom a ploché papierové vrecúško bez šnúrky. Aj obal je skoro rovnaký – tmavé puzdro s prúžkami, rytina polí, „No plastic wrappings“, bio značka EÚ a žabka Rainforest Alliance. Rozdiel je v ovocí: v rohu sú namiesto čerešní a granátového jablka namaľované jahody s lístkami. A malé číslo: „70% Certified Herbal Ingredients“ (na 003 je 50 %). Vzadu zloženie po anglicky.",
+        priprava: "100 °C, 5–10 minút, 4 g",
+        rastliny: ["ibištek", "jablko", "baza čierna", "sladké drievko", "pomaranč", "škorica", "čučoriedka", "malina", "jahoda"],
+        poznamka: "Na obale sú namaľované jahody, ale kúskov jahôd je vnútri len 0,5 %. Najviac je ibišteku a jablka (24 %), potom bazy (10 %), pomarančovej kôry (5 %), čučoriedok a malín (po 1 %), k tomu sladké drievko, škorica a kvety bazy. Pitý pri tretej návšteve cukrárne v Spišskej Novej Vsi – a v noci takmer zamenený s dvojčaťom Julius Meinl 003.",
+        odkaz: { text: "Lodný denník plavčíka: Tretie pristátie v prístave Meinl – nočný poplach pri truhlici", subor: "zivot_zberatela_dennik_2026_12_18.html" } }
     ]
   },
   {
@@ -1727,6 +1764,8 @@ window.ZBIERKA = [
     ]
   }
 ];
+// Dátum zverejnenia: vrecúško s od: sa ukáže až v ten deň.
+window.ZBIERKA.forEach(function (f) { if (f.vrecuska) f.vrecuska = window.ZVEREJNI(f.vrecuska); });
 
 // Rastliny, ktoré už majú na stránke vlastný článok.
 window.RASTLINY_STRANKY = {

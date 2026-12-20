@@ -1,3 +1,34 @@
+// ---- Dátum zverejnenia (od 21. 12. 2026) ----
+// Hotový článok môže byť na internete vopred, ale schovaný. Riadok s od: "RRRR-MM-DD"
+// (v novinkách, kalendári, zozname ľudí, zbierke) sa ukáže až v ten deň; karta článku
+// v HTML dostane data-od="RRRR-MM-DD". Prehľad všetkého, čo čaká: cakaren.html.
+// Náhľad do budúcnosti: k adrese pridať ?nahlad=2026-12-22 (platí, kým sa nezavrie okno),
+// koniec náhľadu: ?nahlad=koniec
+(function () {
+  if (window.ZVEREJNENE) return;
+  var nahlad = null;
+  try {
+    var m = location.search.match(/[?&]nahlad=(\d{4}-\d{2}-\d{2}|koniec)/);
+    if (m) { if (m[1] === "koniec") sessionStorage.removeItem("nahlad"); else sessionStorage.setItem("nahlad", m[1]); }
+    nahlad = sessionStorage.getItem("nahlad");
+  } catch (e) {}
+  var d = new Date();
+  var dnes = nahlad || (d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2));
+  window.ZVEREJNENE = function (od) { return !od || String(od) <= dnes; };
+  window.ZVEREJNI = function (pole) { return (pole || []).filter(function (x) { return window.ZVEREJNENE(x && x.od); }); };
+  window.NAHLAD_DATUM = nahlad;
+  document.addEventListener("DOMContentLoaded", function () {
+    var e = document.querySelectorAll("[data-od]");
+    for (var i = 0; i < e.length; i++) if (window.ZVEREJNENE(e[i].getAttribute("data-od"))) e[i].classList.add("zverejnene");
+    if (nahlad) {
+      var p = nahlad.split("-"), b = document.createElement("div");
+      b.className = "nahlad-lista";
+      b.innerHTML = "🔔 Náhľad: stránka sa tvári, že je " + (+p[2]) + ". " + (+p[1]) + ". " + p[0] + ". <a href=\"?nahlad=koniec\">Koniec náhľadu</a>";
+      document.body.appendChild(b);
+    }
+  });
+})();
+
 // Hlavné časti stránky. Keď má časť skutočný obsah, zmeníme hotove na true.
 // Až potom sa jej hrnček dá kliknúť a objaví sa v menu.
 window.SEKCIE = [
@@ -11,6 +42,8 @@ window.SEKCIE = [
 // pripíše navrch. Novinky sú upútavky: majú návštevníka zlákať, nie len oznámiť.
 // odkaz: stránka, na ktorú novinka vedie.
 window.NOVINKY = [
+  { datum: "12. 1. 2027", od: "2027-01-12", text: "Spisovateľ, ktorý vedel, ako má vyzerať dobrá šálka čaju", odkaz: "svet_caju_orwell.html" },
+  { datum: "22. 12. 2026", od: "2026-12-22", text: "Nočný poplach pri truhlici: plavčík a dvojčatá od Meinla", odkaz: "zivot_zberatela_dennik_2026_12_18.html" },
   { datum: "21. 12. 2026", text: "Vianočný príbeh: domček, ktorý si nemohli vziať domov", odkaz: "svet_caju_jones.html" },
   { datum: "19. 12. 2026", text: "Nová rastlina: zázvor – ďumbier, libra za ovcu a perníkoví panáčikovia", odkaz: "svet_caju_zazvor.html" },
   { datum: "17. 12. 2026", text: "Pohár plný čajov a pečivo, ktoré neprezradili ani za hus", odkaz: "zivot_zberatela_skalica.html" },
@@ -43,3 +76,4 @@ window.NOVINKY = [
   { datum: "2. 11. 2026", text: "Prečo mätu piepornú v lese takmer nestretnete", odkaz: "svet_caju_mata_pieporna.html" },
   { datum: "2. 11. 2026", text: "Šípka z čaju", odkaz: "svet_caju_ruza_sipova.html" }
 ];
+window.NOVINKY = window.ZVEREJNI(window.NOVINKY);   // novinky s od: sa ukážu až v ten deň
