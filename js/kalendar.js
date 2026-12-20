@@ -7,6 +7,13 @@
 // odkaz_text: čo sa napíše na odkaz.
 window.KALENDAR = [
   {
+    den: 8, mesiac: 12, rok: 1958,
+    nazov: "Strieborná plaketa z Moskvy",
+    popis: "Na striebornej plakete je ruský nápis MOCKBA (Moskva) a dátum 8. decembra 1958. Z vďaky ju dostal Merrill Fernando od rodiny Jonesovcov – chlapec, ktorého kedysi prijali za učňa. V tom čase firma Jones ako jediná vyvážala cejlónsky čaj do Sovietskeho zväzu. Plaketa potom visela v Merrillovej kancelárii.",
+    priblizne: false, vlastny: false, druh: "predmet",
+    odkaz: "svet_caju_jones.html", odkaz_text: "Príbeh firmy Jones a Merrilla"
+  },
+  {
     den: 10, mesiac: 5, rok: 1848,
     nazov: "Narodil sa Thomas Lipton",
     popis: "V škótskom Glasgowe sa narodil obchodník Thomas Lipton. Jeho meno dodnes nesie jedna z najznámejších čajových značiek na svete.",

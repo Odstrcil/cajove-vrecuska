@@ -15,7 +15,12 @@
       S = ["Neznáma pani a vrecúško v konvičke", "zivot_zberatela_spisska.html"],
       K = ["Knihy o čaji", "cajove_drobnosti_knihy.html"],
       KO = ["Nórsky čaj z Česka", "krabicky_kolonihagen.html"],
-      CI = ["Citáty o čaji", "citaty.html"];
+      CI = ["Citáty o čaji", "citaty.html"],
+      Z = ["Zázvor", "svet_caju_zazvor.html"],
+      SK = ["Pohár plný čajov a konvička s piestom", "zivot_zberatela_skalica.html"],
+      MT = ["Mikulášova truhlica s okienkami", "zivot_zberatela_dennik_2026_12_08.html"],
+      VK = ["Vianočné krabičky", "krabicky_vianocne.html"],
+      J = ["Domček, ktorý si nemohli vziať domov", "svet_caju_jones.html"];     // ide na internet s Jonesom 21. 12. 2026
   function F(id, nazov) { return ["Vrecúška " + nazov, "moja_zbierka_firma.html?firma=" + id]; }
 
   window.LUDIA_SKUPINY = {
@@ -67,6 +72,16 @@
     { t: "ludia", m: "Hooper, Walter", k: "Hooper", r: 1931, v: "americký spisovateľ (1931 – 2020), tajomník a priateľ C. S. Lewisa", o: [CI] },
     { t: "ludia", m: "Pinero, Arthur Wing", k: "Pinero", r: 1855, v: "anglický divadelný autor (1855 – 1934)", o: [CI] },
     { t: "ludia", m: "Seton, Ernest Thompson", k: "Seton", r: 1860, v: "spisovateľ, maliar a prírodovedec (1860 – 1946)", o: [CI] },
+    // doplnené 19. 12. 2026 – už na internete
+    { t: "ludia", m: "Konfucius", k: "Konfucius", r: -551, v: "čínsky mudrc (551 – 479 pred n. l.), zázvor mal rád", o: [Z] },
+    { t: "ludia", m: "Alžbeta I.", k: "Alzbeta I", p: true, r: 1533, v: "anglická kráľovná (1533 – 1603), dala piecť perníkových panáčikov", o: [Z] },
+    { t: "ludia", m: "Plicka, Karol", k: "Plicka", r: 1894, v: "slovenský fotograf a filmár (1894 – 1987), nakrútil film Zem spieva", o: [MT] },
+    // ide na internet s Jonesom 21. 12. 2026
+    { t: "ludia", m: "Taylor, James", k: "Taylor", r: 1835, v: "škótsky plantážnik (1835 – 1892), začal na Cejlóne pestovať čaj", o: [J] },
+    { t: "ludia", m: "Jones, Arthur Frederick", k: "Jones Arthur", p: true, r: 1912, v: "britský obchodník, v roku 1912 založil v Colombe čajovú firmu", o: [J, F("jones", "Jones")] },
+    { t: "ludia", m: "Jones, Dennis a Alan", k: "Jones Dennis", p: true, r: null, v: "synovia A. F. Jonesa, spolu s otcom viedli čajovú firmu", o: [J] },
+    { t: "ludia", m: "Fernando, Merrill J.", k: "Fernando Merrill", p: true, r: 1930, v: "srílanský ochutnávač čaju (1930 – 2023), zakladateľ čaju Dilmah", o: [J] },
+    { t: "ludia", m: "Fernando, Dilhan a Malik", k: "Fernando Dilhan", r: null, v: "synovia Merrilla Fernanda, z ich mien vzniklo meno Dilmah", o: [J] },
 
     // ---- Autori kníh a kresieb ----
     { t: "autori", m: "Roussin, Antoine", k: "Roussin", r: 1819, v: "litograf z ostrova Réunion (1819 – 1894), nakreslil Edmonda", o: [V] },
@@ -80,6 +95,11 @@
     { t: "autori", m: "Chaudhuri, K. N.", k: "Chaudhuri", r: null, v: "historik, písal o obchode Východoindickej spoločnosti", o: [C] },
     { t: "autori", m: "Richardson, D.", k: "Richardson", r: null, v: "historik, písal o cukre a obchode v 18. storočí", o: [C] },
     { t: "autori", m: "Hutková", k: "Hutkova", r: null, v: "historička, písala o predaji čaju v Británii", o: [C] },
+    // doplnené 19. 12. 2026 – už na internete
+    { t: "autori", m: "Brezina, Peter", k: "Brezina", r: null, v: "spoluautor článku Záhorského múzea o skalickom zázvorníku", o: [SK] },
+    { t: "autori", m: "Drahošová, Viera", k: "Drahosova", r: null, v: "spoluautorka článku Záhorského múzea o skalickom zázvorníku", o: [SK] },
+    { t: "autori", m: "Kunec, Patrik", k: "Kunec", r: null, v: "autor fotografie skalického Kostola Najsvätejšej Trojice", o: [SK] },
+
 
     // ---- Postavy z mýtov, Biblie a rozprávok ----
     { t: "postavy", m: "Hádes", k: "Hades", v: "grécky boh podsvetia", o: [G, M] },
@@ -92,6 +112,8 @@
     { t: "postavy", m: "Krakonoš", k: "Krakonos", v: "vládca Krkonôš z českých povestí", o: [F("krakonosovo", "Krakonošovo čarobejlí")] },
     { t: "postavy", m: "Kremienok", k: "Kremienok", v: "rozprávková postavička Václava Čtvrtka", o: [F("veltatea", "VeltaTea")] },
     { t: "postavy", m: "Vochomúrka", k: "Vochomurka", v: "rozprávková postavička Václava Čtvrtka", o: [F("veltatea", "VeltaTea")] },
+    { t: "postavy", m: "Perníček", k: "Pernicek", p: true, v: "rozprávkový perníkový panáčik, v Shrekovi sa volá Gingy", o: [Z] },
+    { t: "postavy", m: "Santa Claus", k: "Santa Claus", v: "vianočný starček s darčekmi, máva pred domčekom Jones", o: [VK, J] },   // J až 21. 12.
 
     // ---- Mená na vrecúškach ----
     { t: "caj", m: "Earl Grey", k: "Earl Grey", v: "meno čaju podľa britského premiéra Charlesa Greya, grófa Greya (1764 – 1845)", o: [F("twinings", "Twinings"), F("sonnentor", "Sonnentor"), F("pickwick", "Pickwick"), F("teekanne", "Teekanne")] },

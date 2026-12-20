@@ -1060,3 +1060,13 @@ html { scroll-padding-top: 115px; }
 .okienka-rad a { display: block; text-align: center; text-decoration: none; font-size: 0.85em; line-height: 1.3; }
 .okienka-rad img { display: block; width: 100%; height: auto; aspect-ratio: 300 / 320; object-fit: contain; margin-bottom: 4px; }
 @media (max-width: 600px) { .okienka-rad { gap: 8px; } .okienka-rad a { font-size: 0.75em; } }
+
+/* Stručná suchá história – časová os s rokmi (článok Jones) */
+.sucha-historia { margin: 28px 0; padding: 14px 20px 10px; border-top: 3px double var(--zelena); border-bottom: 3px double var(--zelena); }
+.sucha-historia h2 { margin-top: 4px; text-transform: uppercase; letter-spacing: 0.06em; font-size: 1.05em; }
+.sucha-historia .sucha-uvod { font-style: italic; color: var(--text-jemny); }
+.sucha-historia ul { list-style: none; padding: 0 !important; margin: 0 0 10px; }
+.sucha-historia li { display: grid; grid-template-columns: 7.5em 1fr; gap: 10px; padding: 5px 0; border-bottom: 1px dotted #c9c6b5; font-size: 0.95em; }
+.sucha-historia li b { color: var(--zelena); }
+.sucha-historia .sucha-pozn { font-size: 0.85em; color: var(--text-jemny); }
+@media (max-width: 600px) { .sucha-historia li { grid-template-columns: 5.5em 1fr; } }

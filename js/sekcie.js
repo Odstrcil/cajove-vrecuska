@@ -11,6 +11,7 @@ window.SEKCIE = [
 // pripíše navrch. Novinky sú upútavky: majú návštevníka zlákať, nie len oznámiť.
 // odkaz: stránka, na ktorú novinka vedie.
 window.NOVINKY = [
+  { datum: "21. 12. 2026", text: "Vianočný príbeh: domček, ktorý si nemohli vziať domov", odkaz: "svet_caju_jones.html" },
   { datum: "19. 12. 2026", text: "Nová rastlina: zázvor – ďumbier, libra za ovcu a perníkoví panáčikovia", odkaz: "svet_caju_zazvor.html" },
   { datum: "17. 12. 2026", text: "Pohár plný čajov a pečivo, ktoré neprezradili ani za hus", odkaz: "zivot_zberatela_skalica.html" },
   { datum: "16. 12. 2026", text: "Mimoriadne vydanie! V Bostone je prístav plný čaju", odkaz: "svet_caju_boston.html" },
@@ -18,7 +19,7 @@ window.NOVINKY = [
   { datum: "10. 12. 2026", text: "Lodný denník plavčíka: Mikulášova truhlica s okienkami", odkaz: "zivot_zberatela_dennik_2026_12_08.html" },
   { datum: "2. 12. 2026", text: "Lodný denník plavčíka: poklad v lodnej kuchyni", odkaz: "zivot_zberatela_dennik_2026_12_01.html" },
   { datum: "1. 12. 2026", text: "Novembrová úroda: čo pribudlo za prvý mesiac", odkaz: "zivot_zberatela_obzretie_2026_11.html" },
-  { datum: "1. 12. 2026", text: "Vianočné krabičky: domček, ktorý sa dá zavesiť na stromček", odkaz: "krabicky_vianocne.html" },
+  { datum: "1. 12. 2026", text: "Vianočné krabičky: domček, ktorý sa dá zavesiť", odkaz: "krabicky_vianocne.html" },
   { datum: "24. 11. 2026", text: "Jablko, ktoré dalo meno drahokamu aj zbrani", odkaz: "svet_caju_granatove_jablko.html" },
   { datum: "23. 11. 2026", text: "Kvet ibišteka, ktorý nie je kvet", odkaz: "svet_caju_ibistek_sudansky.html" },
   { datum: "19. 11. 2026", text: "Čajová detektívka: Kto je pán v medailóne?", odkaz: "svet_caju_nelson.html" },

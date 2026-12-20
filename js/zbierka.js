@@ -1693,7 +1693,7 @@ window.ZBIERKA = [
   },
   {
     id: "jones", nazov: "Jones",
-    o_firme: "Cejlónsky čaj zo Srí Lanky od firmy A. F. Jones Exporters (Ceylon). Vianočné vrecúška Winter Warmer bývajú v krabičke v tvare domčeka, ktorý sa dá zavesiť na stromček.",
+    o_firme: "Cejlónsky čaj zo Srí Lanky od firmy A. F. Jones Exporters (Ceylon). Vianočné vrecúška Winter Warmer bývajú v krabičke v tvare domčeka so šnúrkou, ktorý sa dá cez Vianoce zavesiť napríklad na luster alebo do okna.",
     odkaz: { text: "Vianočné krabičky – domček Jones", subor: "krabicky_vianocne.html" },
     vrecuska: [
       { cislo: "001", nazov: "Winter Warmer – Black Tea", preklad: "zimný ohrievač – čierny čaj",
