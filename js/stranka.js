@@ -127,6 +127,9 @@
 
   // Čajový sviatok (Deň čaju) – patrí celému čaju, na titulke má vlastné odpočítavanie.
   function jeCajovySviatok(u) { return u.druh === "sviatok"; }
+  // Hodiny na titulke odpočítavajú len dva skutočné Dni čaju (21. 5. a 15. 12.), označené den_caju: true.
+  // Iné čajové sviatky (napr. Shankang) sa ukážu pod hodinami ako „V kalendári najbližšie“. (22. 12. 2026)
+  function jeDenCaju(u) { return u.den_caju === true; }
 
   // filter: voliteľne len niektoré dni (napr. len čajové sviatky).
   function najblizsia(filter) {
@@ -178,8 +181,8 @@
   function kalendarNaTitulke() {
     var box = document.getElementById("kalendar-udalost");
     if (!box) return;
-    var s = najblizsia(jeCajovySviatok);
-    var o = najblizsia(function (u) { return !jeCajovySviatok(u); });
+    var s = najblizsia(jeDenCaju);
+    var o = najblizsia(function (u) { return !jeDenCaju(u); });
     if (!s) {
       if (o) vyplnUdalost(box, o.udalost, o.dni === 0 ? "Dnes" : (o.dni === 1 ? "Zajtra" : "O " + dni(o.dni)));
       return;

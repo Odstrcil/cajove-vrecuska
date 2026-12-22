@@ -50,7 +50,7 @@ window.KALENDAR = [
     den: 21, mesiac: 5, rok: null,
     nazov: "Medzinárodný deň čaju",
     popis: "Deň čaju vyhlásila Organizácia Spojených národov. Prvýkrát sa oslavoval v roku 2020.",
-    priblizne: false, vlastny: false, druh: "sviatok"
+    priblizne: false, vlastny: false, druh: "sviatok", den_caju: true
   },
   // Shankang – nápad Uja Ľuba 22. 12. 2026. Deň sa riadi mesačným kalendárom; v roku 2027 to je 14.–17. 4.
   // Článok o Pa Aj Lengovi vyjde v deň sviatku 14. 4. 2027 (rozhodol Ujo Ľubo 22. 12. 2026).
@@ -72,7 +72,7 @@ window.KALENDAR = [
     den: 15, mesiac: 12, rok: null,
     nazov: "Deň čaju v krajinách, kde čaj rastie",
     popis: "Pamätný deň ľudí, ktorí čaj pestujú a oberajú. V roku 2005 sa v Naí Dillí prihlásilo k spoločnému vyhláseniu jedenásť čajových krajín, medzi nimi India, Srí Lanka či Nepál.",
-    priblizne: false, vlastny: false, druh: "sviatok",
+    priblizne: false, vlastny: false, druh: "sviatok", den_caju: true,
     odkaz: "svet_caju_den_caju.html", odkaz_text: "Deň čaju, ktorý patrí oberačom"
   },
   {
