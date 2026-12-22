@@ -297,6 +297,8 @@ html { scroll-padding-top: 115px; }
 .karta-text { padding: 12px 20px 12px 0; }
 .karta-nadpis { display: block; font-weight: 600; color: var(--zelena-tmava); font-size: 1.1em; line-height: 1.3; }
 .karta-perex { display: block; margin-top: 6px; color: var(--text-jemny); font-size: 0.9em; }
+/* Meno firmy alebo človeka v texte pod nadpisom: tučné a tmavá oceľovomodrá (22. 12. 2026). */
+.karta-perex strong { color: #275489; font-weight: 700; }
 
 /* Rubriky Svet čaju: menšie karty s rovnakým obrázkom na šírku (3 : 2), aby ich bolo vidno viac naraz. */
 .clanky.temy { gap: 14px; }
