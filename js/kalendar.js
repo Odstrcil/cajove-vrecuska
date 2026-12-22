@@ -58,7 +58,8 @@ window.KALENDAR = [
     den: 14, mesiac: 4, rok: null,
     nazov: "Shankang – sviatok čajového predka",
     popis: "Na čajovej hore Ťing-maj v čínskej provincii Jün-nan slávia Blangovia štyri dni sviatok svojho čajového predka Pa Aj Lenga. Podľa povesti im pred tisíc rokmi zanechal dedičstvo, ktoré ich živí dodnes. Viete aké?",
-    priblizne: true, vlastny: false, druh: "sviatok"
+    priblizne: true, vlastny: false, druh: "sviatok",
+    odkaz: "svet_caju_pa_aj_leng.html", odkaz_text: "Dedičstvo, ktoré sa nedá minúť", odkaz_od: "2027-04-22"   // odkaz sa ukáže až 22. 4. 2027 (Deň Zeme)
   },
   {
     den: 2, mesiac: 10, rok: 1931,

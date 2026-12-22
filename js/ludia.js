@@ -22,7 +22,8 @@
       VK = ["Vianočné krabičky", "krabicky_vianocne.html"],
       J = ["Domček, ktorý si nemohli vziať domov", "svet_caju_jones.html"],     // ide na internet s Jonesom 21. 12. 2026
       O = ["Jedenásť pravidiel pána Orwella", "svet_caju_orwell.html", "2027-01-12"],   // tretí údaj = dátum zverejnenia odkazu
-      P3 = ["Tretie pristátie v prístave Meinl", "zivot_zberatela_dennik_2026_12_18.html", "2026-12-22"];
+      P3 = ["Tretie pristátie v prístave Meinl", "zivot_zberatela_dennik_2026_12_18.html", "2026-12-22"],
+      PA = ["Dedičstvo, ktoré sa nedá minúť", "svet_caju_pa_aj_leng.html", "2027-04-22"];   // Pa Aj Leng – zverejní sa 22. 4. 2027
   function F(id, nazov) { return ["Vrecúška " + nazov, "moja_zbierka_firma.html?firma=" + id]; }
 
   window.LUDIA_SKUPINY = {
@@ -115,6 +116,7 @@
     { t: "postavy", m: "Hádes", k: "Hades", v: "grécky boh podsvetia", o: [G, M] },
     { t: "postavy", m: "Perzefona", k: "Perzefona", p: true, v: "grécka bohyňa, dcéra Deméter; zjedla zrnká granátového jablka", o: [G, M] },
     { t: "postavy", m: "Deméter", k: "Demeter", v: "grécka bohyňa úrody, matka Perzefony", o: [G] },
+    { t: "postavy", m: "Pa Aj Leng", od: "2027-04-22", k: "Pa Aj Leng", p: true, v: "čajový predok národa Blangov z povestí; svojim potomkom nechal čajové stromy", o: [PA] },
     { t: "postavy", m: "Minthé", k: "Minthe", p: true, v: "nymfa z gréckej povesti, premenená na mätu", o: [M] },
     { t: "postavy", m: "Adam", k: "Adam", v: "biblická postava, prvý človek", o: [G] },
     { t: "postavy", m: "Eva", k: "Eva", v: "biblická postava, prvá žena", o: [G] },

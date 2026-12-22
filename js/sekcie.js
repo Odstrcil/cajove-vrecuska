@@ -42,6 +42,7 @@ window.SEKCIE = [
 // pripíše navrch. Novinky sú upútavky: majú návštevníka zlákať, nie len oznámiť.
 // odkaz: stránka, na ktorú novinka vedie.
 window.NOVINKY = [
+  { datum: "22. 4. 2027", od: "2027-04-22", text: "Na Deň Zeme: predok, ktorý nenechal zlato ani dobytok", odkaz: "svet_caju_pa_aj_leng.html" },
   { datum: "12. 1. 2027", od: "2027-01-12", text: "Spisovateľ, ktorý vedel, ako má vyzerať dobrá šálka čaju", odkaz: "svet_caju_orwell.html" },
   { datum: "22. 12. 2026", od: "2026-12-22", text: "Nočný poplach pri truhlici: plavčík a dvojčatá od Meinla", odkaz: "zivot_zberatela_dennik_2026_12_18.html" },
   { datum: "21. 12. 2026", text: "Vianočný príbeh: domček, ktorý si nemohli vziať domov", odkaz: "svet_caju_jones.html" },
