@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 50" width="40" height="50">
+  <defs>
+    <linearGradient id="zlta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b07f0e"/>
+      <stop offset="0.38" stop-color="#ffe680"/>
+      <stop offset="0.68" stop-color="#e8b520"/>
+      <stop offset="1" stop-color="#9c6d08"/>
+    </linearGradient>
+    <linearGradient id="masla" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0473f"/>
+      <stop offset="1" stop-color="#a3231f"/>
+    </linearGradient>
+  </defs>
+  <!-- tieň na komode -->
+  <ellipse cx="20" cy="47.6" rx="15" ry="1.8" fill="#5a3c1e" opacity="0.28"/>
+  <!-- telo zvona -->
+  <path d="M20 11.5 C15 11.5 13.6 14.2 13.4 18 L13 25.5 C12.6 32.5 10 37.2 5 41 L35 41 C30 37.2 27.4 32.5 27 25.5 L26.6 18 C26.4 14.2 25 11.5 20 11.5 Z" fill="url(#zlta)"/>
+  <!-- okraj -->
+  <path d="M4 41 Q20 45.4 36 41 Q36.6 42.6 35 43.2 Q20 47.2 5 43.2 Q3.4 42.6 4 41 Z" fill="url(#zlta)"/>
+  <!-- ozdobné pásiky -->
+  <path d="M13.2 21 Q20 22.6 26.8 21" stroke="#9c6d08" stroke-width="0.8" fill="none" opacity="0.7"/>
+  <path d="M10.6 35.2 Q20 37.6 29.4 35.2" stroke="#9c6d08" stroke-width="0.8" fill="none" opacity="0.7"/>
+  <!-- odlesk -->
+  <path d="M16.4 15.5 C15.4 21 15.2 28 13.6 34.5" stroke="#fffbe0" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.75"/>
+  <!-- mašľa: stužky -->
+  <path d="M19 10 L14.2 19.5 L16.4 18.6 L17.2 21 L20.6 11 Z" fill="url(#masla)"/>
+  <path d="M21 10 L25.8 19.5 L23.6 18.6 L22.8 21 L19.4 11 Z" fill="url(#masla)"/>
+  <!-- mašľa: slučky -->
+  <path d="M19.4 8.6 C16 4.2 10.4 4.6 11 8.4 C11.6 11.6 16.6 11 19.4 9.8 Z" fill="url(#masla)"/>
+  <path d="M20.6 8.6 C24 4.2 29.6 4.6 29 8.4 C28.4 11.6 23.4 11 20.6 9.8 Z" fill="url(#masla)"/>
+  <path d="M18.6 8.7 C16.2 6.6 13.6 6.8 13.4 8.2" stroke="#7d1815" stroke-width="0.6" fill="none" opacity="0.6"/>
+  <path d="M21.4 8.7 C23.8 6.6 26.4 6.8 26.6 8.2" stroke="#7d1815" stroke-width="0.6" fill="none" opacity="0.6"/>
+  <!-- uzlík -->
+  <ellipse cx="20" cy="9.2" rx="2" ry="1.9" fill="#b52a25"/>
+</svg>

@@ -3,11 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Čakáreň – Svet čajových vrecúšok</title>
+  <title>Čo pripravujeme – Svet čajových vrecúšok</title>
   <meta name="robots" content="noindex, nofollow">
   <link rel="stylesheet" href="webcaje.css">
   <script src="js/sekcie.js"></script>
   <script src="js/stranka.js"></script>
+  <script>
+    // Cvičná stránka (u autora v počítači) ukáže aj odkazy a poznámky pre autora.
+    // Na internete návštevník uvidí len názvy a dátumy – upútavku.
+    (function () {
+      var h = location.hostname;
+      if (location.protocol === "file:" || h === "localhost" || h === "127.0.0.1") document.documentElement.className += " cvicna";
+    })();
+  </script>
 </head>
 <body>
   <header class="vnutorna-hlavicka">
@@ -16,37 +24,43 @@
   </header>
 
   <main class="obsah clanok">
-    <h1>🔔 Čakáreň</h1>
-    <p class="perex">Hotové články, ktoré už sú na internete, ale zatiaľ schované. V určený deň sa samy rozsvietia.</p>
+    <h1>🔔 Čo pripravujeme</h1>
+    <p class="perex">Zazvonili ste na správnom mieste. Tieto články sú už napísané a čakajú na svoj deň. Vtedy sa na stránke samy objavia.</p>
 
-    <p>Táto stránka nie je v menu a Google ju nehľadá. Je tu len pre autora zbierky a pre Clauda. Každý článok tu ide až po schválení autorom – na jeho „nahraj“ a s dátumom, ktorý určil.</p>
-    <p>V deň zverejnenia sa naraz ukáže karta článku, novinka na titulnej stránke, odkaz v kalendári aj mená v zozname ľudí. Dovtedy ich návštevníci nevidia. Dátum sa dá zmeniť, kým ten deň nepríde – stačí povedať Claudovi.</p>
-    <p><strong>Pozor:</strong> schované neznamená zamknuté. Kto pozná presnú adresu článku, otvorí si ho. Preto sem nikdy nič súkromné.</p>
+    <!-- Len na cvičnej stránke (pre autora a Clauda): -->
+    <div class="len-cvicna cakaren-autor">
+      <p><strong>Čakáreň pre autora.</strong> Toto vidíš len na cvičnej stránke. Návštevník na internete vidí iba názvy a dátumy, bez odkazov a bez náhľadov.</p>
+      <p>Každý článok tu ide až po schválení autorom – na jeho „nahraj“ a s dátumom, ktorý určil. V deň zverejnenia sa naraz ukáže karta článku, novinka na titulnej stránke, odkaz v kalendári aj mená v zozname ľudí. Dátum sa dá zmeniť, kým ten deň nepríde – stačí povedať Claudovi.</p>
+      <p><strong>Pozor:</strong> schované neznamená zamknuté. Kto pozná presnú adresu článku, otvorí si ho. Preto sem nikdy nič súkromné.</p>
+    </div>
 
-    <h2>Čaká na zverejnenie</h2>
     <ul class="cakaren-zoznam">
       <li data-cakaren-od="2026-12-22">
         <p class="cakaren-nadpis">🔔 <a href="zivot_zberatela_dennik_2026_12_18.html">Lodný denník plavčíka: Tretie pristátie v prístave Meinl</a></p>
-        <p class="cakaren-datum">Rozsvieti sa: <strong>utorok 22. 12. 2026</strong> <span class="cakaren-stav"></span></p>
-        <p>Čo sa rozsvieti: karta v Živote zberateľa, novinka na titulnej stránke, vrecúško Julius Meinl 006 v zbierke, v zozname ľudí Kolschitzky, Diodato, Thun a Binder a odkaz pri Juliusovi Meinlovi.</p>
-        <p><a href="index.html?nahlad=2026-12-22">Pozrieť, ako bude stránka vyzerať 22. 12.</a></p>
+        <p class="cakaren-datum">Objaví sa: <strong>utorok 22. 12. 2026</strong> <span class="cakaren-stav"></span></p>
+        <p class="len-cvicna">Čo sa rozsvieti: karta v Živote zberateľa, novinka na titulnej stránke, vrecúško Julius Meinl 006 v zbierke, v zozname ľudí Kolschitzky, Diodato, Thun a Binder a odkaz pri Juliusovi Meinlovi.</p>
+        <p class="len-cvicna"><a href="index.html?nahlad=2026-12-22">Pozrieť, ako bude stránka vyzerať 22. 12.</a></p>
       </li>
       <li data-cakaren-od="2027-01-12">
         <p class="cakaren-nadpis">🔔 <a href="svet_caju_orwell.html">Jedenásť pravidiel pána Orwella</a></p>
-        <p class="cakaren-datum">Rozsvieti sa: <strong>utorok 12. 1. 2027</strong> <span class="cakaren-stav"></span></p>
-        <p>Čo sa rozsvieti: karta vo Svete čaju (História), novinka na titulnej stránke, odkaz v kalendári pri 12. januári (upútavka bez odkazu tam už je), Orwell v zozname ľudí so zeleným riadkom a odkazom, k tomu Fisher a Bristolová.</p>
-        <p><a href="index.html?nahlad=2027-01-12">Pozrieť, ako bude stránka vyzerať 12. 1.</a></p>
+        <p class="cakaren-datum">Objaví sa: <strong>utorok 12. 1. 2027</strong> <span class="cakaren-stav"></span></p>
+        <p class="len-cvicna">Čo sa rozsvieti: karta vo Svete čaju (História), novinka na titulnej stránke, odkaz v kalendári pri 12. januári (upútavka bez odkazu tam už je), Orwell v zozname ľudí so zeleným riadkom a odkazom, k tomu Fisher a Bristolová.</p>
+        <p class="len-cvicna"><a href="index.html?nahlad=2027-01-12">Pozrieť, ako bude stránka vyzerať 12. 1.</a></p>
       </li>
-      <li data-cakaren-od="2027-04-22">
+      <li data-cakaren-od="2027-04-14">
         <p class="cakaren-nadpis">🔔 <a href="svet_caju_pa_aj_leng.html">Dedičstvo, ktoré sa nedá minúť</a></p>
-        <p class="cakaren-datum">Rozsvieti sa: <strong>štvrtok 22. 4. 2027</strong> <span class="cakaren-stav"></span></p>
-        <p>Čo sa rozsvieti: karta vo Svete čaju (História), novinka na titulnej stránke, odkaz v kalendári pri sviatku Shankang (14. apríla), Pa Aj Leng v zozname ľudí.</p>
-        <p><a href="index.html?nahlad=2027-04-22">Pozrieť, ako bude stránka vyzerať 22. 4.</a></p>
+        <p class="cakaren-datum">Objaví sa: <strong>streda 14. 4. 2027</strong> <span class="cakaren-stav"></span></p>
+        <p class="len-cvicna">Čo sa rozsvieti: karta vo Svete čaju (História), novinka na titulnej stránke, odkaz v kalendári pri sviatku Shankang (14. apríla), Pa Aj Leng v zozname ľudí.</p>
+        <p class="len-cvicna"><a href="index.html?nahlad=2027-04-14">Pozrieť, ako bude stránka vyzerať 14. 4.</a></p>
       </li>
     </ul>
 
-    <h2>Ako sa pozrieť do budúcnosti</h2>
-    <p>Odkaz „Pozrieť, ako bude stránka vyzerať…“ prepne stránku do náhľadu. Dole sa objaví žltý pásik so zvončekom a celá stránka sa tvári, akoby už bol ten deň – dá sa po nej chodiť a klikať. Náhľad vidí len ten, kto naň klikol. Skončí sa tlačidlom „Koniec náhľadu“ alebo zavretím okna.</p>
+    <p class="cakaren-pod">Kým sa dočkáte, nalejte si čaj a <a href="cajove_drobnosti.html">vráťte sa do izby</a>. Možno tam nájdete ešte niečo schované.</p>
+
+    <div class="len-cvicna">
+      <h2>Ako sa pozrieť do budúcnosti</h2>
+      <p>Odkaz „Pozrieť, ako bude stránka vyzerať…“ prepne stránku do náhľadu. Dole sa objaví žltý pásik so zvončekom a celá stránka sa tvári, akoby už bol ten deň – dá sa po nej chodiť a klikať. Náhľad vidí len ten, kto naň klikol. Skončí sa tlačidlom „Koniec náhľadu“ alebo zavretím okna.</p>
+    </div>
   </main>
 
   <footer class="pata">
@@ -54,13 +68,17 @@
   </footer>
   <script>
     // Pri každom článku ukáže, či ešte čaká, alebo už svieti.
+    // Na internete je názov článku odkazom, až keď článok svieti; dovtedy len text.
     (function () {
+      var cvicna = /(^| )cvicna( |$)/.test(document.documentElement.className);
       var e = document.querySelectorAll("[data-cakaren-od]");
       for (var i = 0; i < e.length; i++) {
         var od = e[i].getAttribute("data-cakaren-od"), s = e[i].querySelector(".cakaren-stav");
         var svieti = window.ZVEREJNENE && window.ZVEREJNENE(od) && !window.NAHLAD_DATUM;
-        if (s) s.textContent = svieti ? "– ✅ už svieti" : "– ⏳ čaká";
+        if (s) s.textContent = svieti ? "– ✅ už je na stránke" : "– ⏳ čaká";
         if (svieti) e[i].className = "cakaren-svieti";
+        var a = e[i].querySelector(".cakaren-nadpis a");
+        if (a && !cvicna && !svieti) a.parentNode.replaceChild(document.createTextNode(a.textContent), a);
       }
     })();
   </script>

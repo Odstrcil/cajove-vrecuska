@@ -870,6 +870,29 @@ html { scroll-padding-top: 115px; }
 .izba .dierka:hover img, .izba .dierka:focus-visible img { filter: brightness(1.25) drop-shadow(0 0 3px rgba(255, 236, 180, 0.95)); }
 .izba .dierka:focus-visible { outline: 2px solid #fffdf7; outline-offset: 4px; }
 
+/* Zvonček na komode (21. 12. 2026) – tajné miesto, vedie do „Čo pripravujeme“. Stojí spodkom na bode left/top. */
+.izba .zvoncek {
+  position: absolute;
+  width: max(13px, 2.7%);
+  aspect-ratio: 4 / 5;
+  transform: translate(-50%, -100%);
+  transform-origin: 50% 10%;
+}
+.izba .zvoncek img { display: block; width: 100%; height: 100%; }
+.izba .zvoncek::before { content: ""; position: absolute; inset: -14px -16px; }
+.izba .zvoncek:hover img, .izba .zvoncek:focus-visible img { filter: brightness(1.15) drop-shadow(0 0 3px rgba(255, 236, 180, 0.95)); }
+.izba .zvoncek:focus-visible { outline: 2px solid #fffdf7; outline-offset: 4px; }
+@media (prefers-reduced-motion: no-preference) {
+  .izba .zvoncek:hover img { animation: zvonenie 0.6s ease-in-out; transform-origin: 50% 10%; }
+}
+@keyframes zvonenie {
+  0%, 100% { transform: rotate(0); }
+  20% { transform: rotate(14deg); }
+  40% { transform: rotate(-11deg); }
+  60% { transform: rotate(7deg); }
+  80% { transform: rotate(-4deg); }
+}
+
 .zasuvka {
   position: fixed; inset: 0; z-index: 1000;
   background: #120c06;
@@ -1109,3 +1132,8 @@ html { scroll-padding-top: 115px; }
 .cakaren-zoznam li.cakaren-svieti { border-left-color: var(--zelena); opacity: 0.75; }
 .cakaren-zoznam p { margin: 0 0 8px; }
 .cakaren-nadpis { font-size: 1.1em; font-weight: bold; }
+/* Na internete len upútavka; poznámky a odkazy pre autora len na cvičnej stránke (trieda .cvicna na html). */
+.len-cvicna { display: none; }
+html.cvicna .len-cvicna { display: block; }
+.cakaren-autor { margin: 0 0 20px; padding: 10px 16px 2px; background: #fff3c4; border: 1px dashed #c9a227; border-radius: 6px; }
+.cakaren-pod { margin-top: 24px; font-style: italic; }

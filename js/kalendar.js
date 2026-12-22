@@ -53,13 +53,13 @@ window.KALENDAR = [
     priblizne: false, vlastny: false, druh: "sviatok"
   },
   // Shankang – nápad Uja Ľuba 22. 12. 2026. Deň sa riadi mesačným kalendárom; v roku 2027 to je 14.–17. 4.
-  // Článok (príbeh Pa Aj Lenga) by mohol vyjsť 22. 4. na Deň Zeme – zatiaľ len nápad.
+  // Článok o Pa Aj Lengovi vyjde v deň sviatku 14. 4. 2027 (rozhodol Ujo Ľubo 22. 12. 2026).
   {
     den: 14, mesiac: 4, rok: null,
     nazov: "Shankang – sviatok čajového predka",
     popis: "Na čajovej hore Ťing-maj v čínskej provincii Jün-nan slávia Blangovia štyri dni sviatok svojho čajového predka Pa Aj Lenga. Podľa povesti im pred tisíc rokmi zanechal dedičstvo, ktoré ich živí dodnes. Viete aké?",
     priblizne: true, vlastny: false, druh: "sviatok",
-    odkaz: "svet_caju_pa_aj_leng.html", odkaz_text: "Dedičstvo, ktoré sa nedá minúť", odkaz_od: "2027-04-22"   // odkaz sa ukáže až 22. 4. 2027 (Deň Zeme)
+    odkaz: "svet_caju_pa_aj_leng.html", odkaz_text: "Dedičstvo, ktoré sa nedá minúť", odkaz_od: "2027-04-14"   // odkaz sa ukáže až 14. 4. 2027 (v deň sviatku)
   },
   {
     den: 2, mesiac: 10, rok: 1931,
