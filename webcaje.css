@@ -1137,3 +1137,37 @@ html { scroll-padding-top: 115px; }
 html.cvicna .len-cvicna { display: block; }
 .cakaren-autor { margin: 0 0 20px; padding: 10px 16px 2px; background: #fff3c4; border: 1px dashed #c9a227; border-radius: 6px; }
 .cakaren-pod { margin-top: 24px; font-style: italic; }
+/* Plavčíkove čmáraniny perom v lodnom denníku (namiesto smajlíkov) */
+.dennik .cmar { display: inline-block; height: 1.7em; width: auto; margin: -0.35em 0.1em -0.35em 0.15em; vertical-align: middle; fill: none; stroke: #2c3e6b; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; transform: rotate(-4deg); overflow: visible; }
+.dennik .cmar[viewBox="0 0 44 56"] { height: 2.3em; margin-top: -0.6em; margin-bottom: -0.6em; transform: rotate(3deg); }
+.dennik .cmar .cmar-oranz { stroke: #d9772b; stroke-width: 3; opacity: 0.75; }
+/* Posuvný pásik vrecúšok pod zápisom (4. zápis plavčíka – celý adventný kalendár) */
+.okienka-pasik { list-style: none; display: flex; gap: 14px; margin: 16px 0 0; padding: 4px 2px 14px !important; overflow-x: auto; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; scrollbar-color: var(--zelena) var(--zelena-svetla); }
+.okienka-pasik li { flex: 0 0 130px; margin: 0; scroll-snap-align: start; }
+.okienka-pasik a { display: block; text-align: center; text-decoration: none; font-size: 0.85em; line-height: 1.3; }
+.okienka-pasik img { display: block; width: 100%; height: auto; aspect-ratio: 300 / 320; object-fit: contain; margin-bottom: 4px; }
+/* Fotka vystrihnutá nožničkami podľa obrysu a prilepená do denníka */
+.clanok .dennik figure.dennik-vystrizok { max-width: 350px; }
+.vystrizky { position: relative; aspect-ratio: 900 / 1200; margin-bottom: 8px; filter: drop-shadow(0 2px 4px rgba(60, 40, 10, 0.35)); }
+.clanok .dennik .vystrizky img { position: absolute; height: auto; max-width: none; margin: 0; border-radius: 0; }
+.clanok .dennik .vystrizky .v-kalendar { left: 0; top: 12.5%; width: 64.5%; clip-path: polygon(24% 1%, 51.5% 4.5%, 75% 33.5%, 86% 47.5%, 87% 63%, 91.5% 72%, 96% 87.5%, 73% 95.5%, 66% 98.5%, 9.5% 99%, 1.5% 86%, 5% 64%, 8% 44%, 11% 24%, 14.5% 5%); }
+.clanok .dennik .vystrizky .v-obal { left: 28.5%; top: 16.2%; width: 65%; transform: rotate(-14deg); transform-origin: 0 0; box-shadow: 0 2px 8px rgba(60, 40, 10, 0.4); }
+.clanok .dennik .vystrizky .v-vrecusko { left: 48.5%; top: 77.5%; width: 24%; transform: rotate(6deg); box-shadow: 0 2px 6px rgba(60, 40, 10, 0.4); }
+.clanok .dennik .dennik-listok figure.listok-portret { max-width: 210px; }
+/* Na širšej obrazovke text lístka portrét obteká; na telefóne ostáva portrét v strede */
+@media (min-width: 560px) {
+  .clanok .dennik .dennik-listok figure.listok-portret { float: left; width: 170px; margin: 4px 18px 10px 0; }
+  .clanok .dennik .dennik-listok figure.listok-portret figcaption { font-size: 0.8em; line-height: 1.35; }
+  .dennik .dennik-listok::after { clear: both; }
+}
+/* Plavčíkova kresba vo voľnom mieste pri vystrihnutom kalendári */
+.vystrizky .v-kresba { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: #2c3e6b; stroke-width: 4.6; stroke-linecap: round; stroke-linejoin: round; }
+.vystrizky .v-kresba [class^="k-"] { stroke: none; opacity: 0.6; }
+.vystrizky .v-kresba .k-zelena { stroke: #5d8a4a; stroke-width: 13; opacity: 0.45; }
+.vystrizky .v-kresba .k-zlta { fill: #e9b93a; }
+.vystrizky .v-kresba .k-cervena { fill: #c8473c; }
+.vystrizky .v-kresba .k-oranz { fill: #e08a3c; }
+.vystrizky .v-kresba .k-modra { fill: #4f82b8; }
+/* Počítadlá v denníku na dvoch riadkoch: prvý vľavo, druhý vpravo */
+.dennik .dennik-pocitadla.dva-riadky span { display: block; text-align: left; }
+.dennik .dennik-pocitadla.dva-riadky span + span { text-align: right; }

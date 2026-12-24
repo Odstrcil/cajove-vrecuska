@@ -19,6 +19,7 @@
       Z = ["Zázvor", "svet_caju_zazvor.html"],
       SK = ["Pohár plný čajov a konvička s piestom", "zivot_zberatela_skalica.html"],
       MT = ["Mikulášova truhlica s okienkami", "zivot_zberatela_dennik_2026_12_08.html"],
+      PO = ["Posledné okienko", "zivot_zberatela_dennik_2026_12_24.html"],
       VK = ["Vianočné krabičky", "krabicky_vianocne.html"],
       J = ["Domček, ktorý si nemohli vziať domov", "svet_caju_jones.html"],     // ide na internet s Jonesom 21. 12. 2026
       O = ["Jedenásť pravidiel pána Orwella", "svet_caju_orwell.html", "2027-01-12"],   // tretí údaj = dátum zverejnenia odkazu
@@ -78,6 +79,8 @@
     // doplnené 19. 12. 2026 – už na internete
     { t: "ludia", m: "Konfucius", k: "Konfucius", r: -551, v: "čínsky mudrc (551 – 479 pred n. l.), zázvor mal rád", o: [Z] },
     { t: "ludia", m: "Alžbeta I.", k: "Alzbeta I", p: true, r: 1533, v: "anglická kráľovná (1533 – 1603), dala piecť perníkových panáčikov", o: [Z] },
+    { t: "ludia", m: "Čajkovskij, Piotr Iľjič", k: "Cajkovskij", r: 1840, v: "ruský skladateľ (1840 – 1893), autor symfónie Zimné sny", o: [PO] },
+    { t: "ludia", m: "Mecková, Nadežda von", k: "Meckova", r: 1831, v: "ruská podporovateľka hudby (1831 – 1894), dlhé roky pomáhala Čajkovskému", o: [PO] },
     { t: "ludia", m: "Plicka, Karol", k: "Plicka", r: 1894, v: "slovenský fotograf a filmár (1894 – 1987), nakrútil film Zem spieva", o: [MT] },
     // ide na internet s Jonesom 21. 12. 2026
     { t: "ludia", m: "Taylor, James", k: "Taylor", r: 1835, v: "škótsky plantážnik (1835 – 1892), začal na Cejlóne pestovať čaj", o: [J] },

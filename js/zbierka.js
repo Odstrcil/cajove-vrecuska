@@ -231,7 +231,8 @@ window.ZBIERKA = [
         na_obale: "Biele vrecúško. Vpredu snehuliak v klobúku a pruhovanom šále, vedľa neho darčeky a želanie „Veselé Vianoce praje elixír“. Vzadu názov „Vianočný čaj“ a zloženie.",
         priprava: "2,5 dl, 100 °C, 10–15 minút",
         rastliny: ["jablko", "škorica", "ibištek"],
-        poznamka: "Zloženie: jablková dužina, kôra škoricovníka cejlónskeho, kvet ibišteka sudánskeho. Jeden čaj a tri obrázky: jablko (Elixír 031), Betlehem (Elixír 037) a snehuliak. Okienko č. 24, posledné v čajovom adventnom kalendári." }
+        poznamka: "Zloženie: jablková dužina, kôra škoricovníka cejlónskeho, kvet ibišteka sudánskeho. Jeden čaj a tri obrázky: jablko (Elixír 031), Betlehem (Elixír 037) a snehuliak. Okienko č. 24, posledné v čajovom adventnom kalendári.",
+        odkaz: { text: "Lodný denník plavčíka: Posledné okienko", subor: "zivot_zberatela_dennik_2026_12_24.html" } }
     ]
   },
   {
