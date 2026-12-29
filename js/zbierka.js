@@ -1894,6 +1894,18 @@ window.ZBIERKA = [
         poznamka: "Pri kvete vanilky na obale si spomeňte na Edmonda – chlapca, ktorý naučil svet vanilku opeľovať.",
         odkaz: { text: "Chlapec, ktorý naučil svet pestovať vanilku", subor: "svet_caju_vanilka_vonava.html#edmond" } }
     ]
+  },
+  {
+    id: "viva", nazov: "VIVA",
+    o_firme: "Značka rakúskej spoločnosti OMV z Viedne. Pod menom VIVA predáva OMV na svojich benzínových pumpách kávu, čaj a občerstvenie. V mojej zbierke je to päťdesiata firma.",
+    vrecuska: [
+      { cislo: "001", nazov: "English Breakfast", preklad: "anglické raňajky – bio čierny čaj",
+        na_obale: "Tmavomodré vrecúško, vpredu vetvička s ružovým kvetom, púčikom a fialovými listami. Vzadu je druh čaju napísaný ôsmimi jazykmi, bio značka EÚ a adresa OMV vo Viedni po bulharsky.",
+        priprava: "3–5 minút, 2,5 g",
+        rastliny: ["čajovník čínsky"],
+        poznamka: "Hľadajte chybičku: po nemecky, anglicky aj česky je na obale čierny čaj, ale po slovensky „Organický zelený čaj“. English Breakfast je čierny. Vo vnútri je vrecko zošité niťou a visačka je k nej prišitá.",
+        odkaz: { text: "Lodný denník plavčíka: ako sa päťdesiata vlajka dostala na palubu", subor: "zivot_zberatela_dennik_2026_12_25.html" } }
+    ]
   }
 ];
 // Dátum zverejnenia: vrecúško s od: sa ukáže až v ten deň.
