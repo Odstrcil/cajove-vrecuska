@@ -13,6 +13,7 @@
       N = ["Kto je pán v medailóne?", "svet_caju_nelson.html"],
       L = ["Thomas Lipton a jeho čaj", "svet_caju_lipton.html"],
       S = ["Neznáma pani a vrecúško v konvičke", "zivot_zberatela_spisska.html"],
+      OM = ["Od horiacej jamy k čaju na pumpe", "svet_caju_omv.html"],
       K = ["Knihy o čaji", "cajove_drobnosti_knihy.html"],
       KO = ["Nórsky čaj z Česka", "krabicky_kolonihagen.html"],
       CI = ["Citáty o čaji", "citaty.html"],
@@ -92,6 +93,10 @@
     { t: "ludia", m: "Kolschitzky, Georg Franz", od: "2026-12-22", k: "Kolschitzky", p: true, r: 1640, v: "posol pri obliehaní Viedne (1640 – 1694), podľa legendy otvoril prvú kaviareň", o: [P3] },
     { t: "ludia", m: "Diodato, Johannes", od: "2026-12-22", k: "Diodato", r: 1685, v: "arménsky obchodník, v roku 1685 otvoril vo Viedni kaviareň", o: [P3] },
     { t: "ludia", m: "Thun, Matteo", od: "2026-12-22", k: "Thun", r: 1952, v: "taliansky dizajnér (nar. 1952), v roku 2004 zjednodušil logo Julius Meinl na červenú siluetu", o: [P3] },
+    // doplnené 29. 12. 2026 – rozhovor o OMV
+    { t: "ludia", m: "Medlen, Ján", k: "Medlen", p: true, r: 1913, v: "roľník z Gbelov (zomrel 1944), pri kopaní kanálov objavil zemný plyn", o: [OM] },
+    { t: "ludia", m: "Vetters, Hermann", k: "Vetters", r: 1914, v: "viedenský geológ, v roku 1914 písal o ropnom náleze v Gbeloch", o: [OM] },
+    { t: "ludia", m: "Ottillingerová, Margarethe", k: "Ottillingerova", p: true, r: 1919, v: "rakúska manažérka (1919 – 1992), jediná žena vo vedení firmy ÖMV", o: [OM] },
     // ide na internet s Orwellom 12. 1. 2027
     { t: "ludia", m: "Fisher, Ronald", od: "2027-01-12", k: "Fisher", r: 1890, v: "britský štatistik (1890 – 1962), skúšal ochutnávanie čaju na ôsmich šálkach", o: [O] },
     { t: "ludia", m: "Bristolová, Muriel", od: "2027-01-12", k: "Bristolova", r: 1888, v: "britská vedkyňa (1888 – 1950), spoznala, čo sa nalialo prvé: čaj či mlieko", o: [O] },

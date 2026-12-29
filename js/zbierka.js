@@ -1898,6 +1898,7 @@ window.ZBIERKA = [
   {
     id: "viva", nazov: "VIVA",
     o_firme: "Značka rakúskej spoločnosti OMV z Viedne. Pod menom VIVA predáva OMV na svojich benzínových pumpách kávu, čaj a občerstvenie. V mojej zbierke je to päťdesiata firma.",
+    odkaz: { text: "Od horiacej jamy k čaju na pumpe – rozhovor o firme OMV", subor: "svet_caju_omv.html" },
     vrecuska: [
       { cislo: "001", nazov: "English Breakfast", preklad: "anglické raňajky – bio čierny čaj",
         na_obale: "Tmavomodré vrecúško, vpredu vetvička s ružovým kvetom, púčikom a fialovými listami. Vzadu je druh čaju napísaný ôsmimi jazykmi, bio značka EÚ a adresa OMV vo Viedni po bulharsky.",
