@@ -275,6 +275,12 @@
       });
       riadok("Rastliny", r);
     }
+    // Kvet na obale, ktorý nie je v čaji, ale máme o ňom článok (VIVA 001).
+    if (v.kvet) {
+      var ak = el("a", null, v.kvet.text);
+      ak.href = v.kvet.subor;
+      riadok("Kvet na obale", ak);
+    }
     riadok("Poznámka", v.poznamka);
     // Odkaz pri jednom vrecúšku, napr. na príbeh zo Života zberateľa.
     if (v.odkaz) {

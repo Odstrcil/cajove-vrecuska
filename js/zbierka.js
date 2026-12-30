@@ -1904,6 +1904,7 @@ window.ZBIERKA = [
         na_obale: "Tmavomodré vrecúško, vpredu vetvička s ružovým kvetom, púčikom a fialovými listami. Vzadu je druh čaju napísaný ôsmimi jazykmi, bio značka EÚ a adresa OMV vo Viedni po bulharsky.",
         priprava: "3–5 minút, 2,5 g",
         rastliny: ["čajovník čínsky"],
+        kvet: { text: "kamélia, sestra čajovníka", subor: "svet_caju_kamelia.html" },
         poznamka: "Hľadajte chybičku: po nemecky, anglicky aj česky je na obale čierny čaj, ale po slovensky „Organický zelený čaj“. English Breakfast je čierny. Vo vnútri je vrecko zošité niťou a visačka je k nej prišitá.",
         odkaz: { text: "Lodný denník plavčíka: ako sa päťdesiata vlajka dostala na palubu", subor: "zivot_zberatela_dennik_2026_12_25.html" } }
     ]

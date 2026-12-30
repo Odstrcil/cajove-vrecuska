@@ -44,6 +44,7 @@ window.SEKCIE = [
 window.NOVINKY = [
   { datum: "14. 4. 2027", od: "2027-04-14", text: "Predok, ktorý svojmu ľudu nenechal zlato ani dobytok", odkaz: "svet_caju_pa_aj_leng.html" },
   { datum: "12. 1. 2027", od: "2027-01-12", text: "Spisovateľ, ktorý vedel, ako má vyzerať dobrá šálka čaju", odkaz: "svet_caju_orwell.html" },
+  { datum: "30. 12. 2026", text: "Nová rastlina: kamélia japonská, zimná ruža z čajového vrecúška", odkaz: "svet_caju_kamelia.html" },
   { datum: "29. 12. 2026", text: "Lodný denník plavčíka: traja stratení a päťdesiata vlajka", odkaz: "zivot_zberatela_dennik_2026_12_25.html" },
   { datum: "29. 12. 2026", text: "Rozhovor: od horiacej jamy k čaju na pumpe", odkaz: "svet_caju_omv.html" },
   { datum: "25. 12. 2026", text: "Posledné okienko: čo robí mrkva v čaji?", odkaz: "zivot_zberatela_dennik_2026_12_24.html" },

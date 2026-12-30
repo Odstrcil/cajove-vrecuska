@@ -660,6 +660,7 @@ html { scroll-padding-top: 115px; }
 
 .latinsky { margin: 0 0 16px; color: var(--text-jemny); }
 .clanok figure.kresba { float: right; width: 38%; max-width: 280px; margin: 0 0 16px 24px; }
+.clanok figure.kresba-vlavo { float: left; margin: 0 24px 16px 0; }
 .clanok figure.kresba img { border-radius: 4px; }
 .clanok ul, .clanok ol { padding-left: 22px; }
 .clanok li { margin-bottom: 6px; }
@@ -687,6 +688,9 @@ html { scroll-padding-top: 115px; }
 .galeria-vysoke img { aspect-ratio: 3 / 4; }
 .galeria-s-popisom { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
 .galeria-s-popisom span { display: block; text-align: center; font-size: 0.85em; margin-top: 4px; color: var(--text-jemny); }
+.galeria-vily { grid-template-columns: repeat(6, 1fr); gap: 16px; }
+.galeria-vily li { grid-column: span 2; }
+.galeria-vily li:nth-child(-n+2) { grid-column: span 3; }
 .clanok figure.video video { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto; border-radius: 8px; background: #222; }
 .clanok figure.video figcaption { text-align: center; }
 
@@ -694,7 +698,10 @@ html { scroll-padding-top: 115px; }
 
 @media (max-width: 600px) {
   .clanok figure.kresba { float: none; width: 70%; max-width: 300px; margin: 0 auto 16px; }
+  .clanok figure.kresba-vlavo { float: none; margin: 0 auto 16px; }
   .galeria { grid-template-columns: repeat(2, 1fr); }
+  .galeria-vily li, .galeria-vily li:nth-child(-n+2) { grid-column: auto; }
+  .galeria-vily li:last-child { grid-column: 1 / -1; }
 }
 
 .zdroje { margin-top: 40px; font-size: 0.85em; color: var(--text-jemny); }
