@@ -492,6 +492,56 @@
     }).observe(document.body, { childList: true, subtree: true });
   }
 
+  // ---- Skok zo zoznamu ľudí rovno na meno v článku ----
+  // Odkaz na článok s koncovkou #kto=Medlen nájde v článku slovo, ktoré sa začína na "Medlen",
+  // posunie sa k nemu a na chvíľu ho zafarbí. Texty článkov sa nemenia.
+  // Keď je meno v článku viackrát: prednosť má tučné meno v texte, potom prvá zmienka v texte,
+  // potom nadpis, popis obrázka a nakoniec zdroje.
+  function najdiMeno(hladane, koren) {
+    var pismeno = /[0-9A-Za-zÀ-ž]/;
+    var chodec = document.createTreeWalker(koren, NodeFilter.SHOW_TEXT);
+    var najlepsie = null, u;
+    while ((u = chodec.nextNode())) {
+      var rodic = u.parentNode;
+      if (rodic.closest("script, style, nav, dialog:not([open]), .rubrika, [hidden]")) continue;
+      var text = u.nodeValue.replace(/[\u00a0\s]/g, " ");
+      var i = text.indexOf(hladane);
+      while (i > 0 && pismeno.test(text.charAt(i - 1))) i = text.indexOf(hladane, i + 1);
+      if (i < 0 || !rodic.getClientRects().length) continue;
+      var vaha = rodic.closest(".zdroje") ? 5 : rodic.closest("figcaption") ? 4 :
+                 rodic.closest("h1, h2, h3") ? 3 : rodic.closest("strong, b") ? 1 : 2;
+      if (!najlepsie || vaha < najlepsie.vaha) {
+        var koniec = i + hladane.length;
+        while (koniec < text.length && pismeno.test(text.charAt(koniec))) koniec++;
+        najlepsie = { uzol: u, od: i, po: koniec, vaha: vaha };
+      }
+      if (vaha === 1) break;
+    }
+    return najlepsie;
+  }
+  var adresaPriPrichode = location.hash;   // okno s vrecúškom si adresu neskôr prepíše
+  function skokNaMeno() {
+    var m = adresaPriPrichode.match(/[#&]kto=(.+)$/);
+    if (!m) return;
+    var hladane;
+    try { hladane = decodeURIComponent(m[1]); } catch (e) { return; }
+    var n = najdiMeno(hladane, document.querySelector("dialog[open]") || document.querySelector("main") || document.body);
+    if (!n) return;
+    var rozsah = document.createRange();
+    rozsah.setStart(n.uzol, n.od);
+    rozsah.setEnd(n.uzol, n.po);
+    var znacka = el("mark", "kto-meno");
+    rozsah.surroundContents(znacka);
+    var pohol = false;
+    ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (d) {
+      window.addEventListener(d, function () { pohol = true; }, { once: true, passive: true });
+    });
+    function posun() { if (!pohol) znacka.scrollIntoView({ block: "center" }); }
+    posun();
+    // Po načítaní písma a obrázkov sa text môže trochu posunúť, preto ešte raz.
+    window.addEventListener("load", posun);
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     sledujViazanie();
     vreckaPriRastline();
@@ -504,5 +554,6 @@
     legendaKalendara();
     zoznamKalendara();
     novinky();
+    setTimeout(skokNaMeno, 0);   // až keď sú hotové aj zoznamy z iných skriptov
   });
 })();

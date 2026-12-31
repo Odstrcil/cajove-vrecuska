@@ -845,6 +845,10 @@ html { scroll-padding-top: 115px; }
 .ludia-zoznam a { color: inherit; }
 .ludia-zaver { margin-top: 28px; font-style: italic; color: var(--zelena-tmava); }
 
+/* Skok zo zoznamu ľudí: meno v článku sa na chvíľu zafarbí a farba pomaly zmizne */
+.kto-meno { color: inherit; background: transparent; border-radius: 4px; padding: 1px 3px; margin: 0 -3px; animation: kto-meno 6s ease-out; }
+@keyframes kto-meno { 0%, 55% { background: #ffe08a; } 100% { background: transparent; } }
+
 /* ---- Zbierka do vrecka: upútavka na titulke a stránka s návodom ---- */
 .vrecko-upoutavka { display: flex; gap: 12px; align-items: center; margin-top: 18px; padding: 12px; border-radius: 12px; background: var(--zelena-svetla); text-decoration: none; color: var(--zelena-tmava); font-size: 0.92em; line-height: 1.4; }
 .vrecko-upoutavka:hover { background: #dfe8cf; }

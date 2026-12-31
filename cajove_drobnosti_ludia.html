@@ -51,6 +51,19 @@
     var zoznam = document.getElementById("ludia-zoznam"), pismena = document.getElementById("ludia-pismena");
     function el(tag, trieda, text) { var e = document.createElement(tag); if (trieda) e.className = trieda; if (text) e.textContent = text; return e; }
     function pismeno(k) { return k.charAt(0).normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase(); }
+    // Časť mena, ktorá sa pri skloňovaní nemení (Plicka – Plicku). Výnimky sú v js/ludia.js: h = pre všetky odkazy,
+    // alebo h: { adresa článku: "slovo" } pre jeden článok.
+    function korenMena(c, adresa) {
+      if (typeof c.h === "string") return c.h;
+      if (c.h && c.h[adresa]) return c.h[adresa];
+      var p = c.m.split(",")[0];
+      return p.length > 4 ? p.replace(/(us|es|és|a|á|e|o)$/, "") : p;
+    }
+    function skok(c, o) {
+      if (c.cely && c.cely.indexOf(o[1]) > -1) return o[1];
+      var k = korenMena(c, o[1]);
+      return o[1] + (k.charAt(0) === "#" ? encodeURI(k) : "#kto=" + encodeURIComponent(k));
+    }
     function radok(c) {
       var li = el("li", c.p ? "pribeh" : "");
       li.appendChild(el("span", "ludia-meno", c.m));
@@ -58,7 +71,7 @@
       var info = el("span", "ludia-veta", "– " + c.v);
       c.o.forEach(function (o) {
         info.appendChild(document.createTextNode(" · "));
-        var a = el("a", null, o[0]); a.href = o[1]; info.appendChild(a);
+        var a = el("a", null, o[0]); a.href = skok(c, o); info.appendChild(a);
       });
       li.appendChild(info);
       return li;

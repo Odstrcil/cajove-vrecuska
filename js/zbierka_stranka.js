@@ -173,7 +173,7 @@
     box.appendChild(mriezka);
 
     // Odkaz z iných stránok môže otvoriť priamo jedno vrecúško: ...?firma=lipton#v002
-    var m = location.hash.match(/^#v(\d{3})$/);
+    var m = location.hash.match(/^#v(\d{3})(?:&kto=.+)?$/);
     if (m) {
       var v = f.vrecuska.filter(function (x) { return x.cislo === m[1]; })[0];
       if (v) ukaz(f, v);
