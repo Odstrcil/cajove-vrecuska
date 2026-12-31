@@ -21,6 +21,13 @@ window.KALENDAR = [
     odkaz: "svet_caju_lipton.html#thomas", odkaz_text: "Príbeh Thomasa Liptona"
   },
   {
+    den: 4, mesiac: 1, rok: 1809,
+    nazov: "Narodil sa Louis Braille",
+    popis: "Na jeho narodeniny pripadá Svetový deň Braillovho písma. Písmo z vypuklých bodiek čítajú nevidiaci prstami. Vedeli ste, že ho nájdete aj na niektorých krabičkách čaju?",
+    priblizne: false, vlastny: false, druh: "osobnost",
+    odkaz: "krabicky_leros_braill.html", odkaz_text: "Krabička, ktorá sa číta prstami", odkaz_od: "2027-01-04"   // odkaz sa ukáže až 4. 1. 2027 (v deň sviatku)
+  },
+  {
     den: 12, mesiac: 1, rok: 1946,
     nazov: "Orwell a jedenásť pravidiel čaju",
     popis: "George Orwell, autor kníh Zvieracia farma a 1984, uverejnil v londýnskych novinách jedenásť rád, ako pripraviť dokonalý čaj. Viete, ako znie tá posledná?",

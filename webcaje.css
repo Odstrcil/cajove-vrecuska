@@ -662,6 +662,8 @@ html { scroll-padding-top: 115px; }
 .clanok figure.kresba { float: right; width: 38%; max-width: 280px; margin: 0 0 16px 24px; }
 .clanok figure.kresba-vlavo { float: left; margin: 0 24px 16px 0; }
 .clanok figure.kresba img { border-radius: 4px; }
+/* Prázdny rámček v článku o Braillovom písme – zámerne bez obrázka */
+.clanok .prazdny-obrazok { aspect-ratio: 4 / 3; border: 1px solid var(--linka); border-radius: 4px; background: #fff; }
 .clanok ul, .clanok ol { padding-left: 22px; }
 .clanok li { margin-bottom: 6px; }
 .clanok blockquote { margin: 12px 0 16px; padding: 4px 20px; border-left: 4px solid var(--zelena); background: var(--zelena-svetla); border-radius: 0 10px 10px 0; }

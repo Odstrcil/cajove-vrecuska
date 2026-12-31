@@ -24,6 +24,7 @@
       PO = ["Posledné okienko", "zivot_zberatela_dennik_2026_12_24.html"],
       VK = ["Vianočné krabičky", "krabicky_vianocne.html"],
       J = ["Domček, ktorý si nemohli vziať domov", "svet_caju_jones.html"],     // ide na internet s Jonesom 21. 12. 2026
+      BR = ["Krabička, ktorá sa číta prstami", "krabicky_leros_braill.html", "2027-01-04"],
       O = ["Jedenásť pravidiel pána Orwella", "svet_caju_orwell.html", "2027-01-12"],   // tretí údaj = dátum zverejnenia odkazu
       P3 = ["Tretie pristátie v prístave Meinl", "zivot_zberatela_dennik_2026_12_18.html", "2026-12-22"],
       PA = ["Dedičstvo, ktoré sa nedá minúť", "svet_caju_pa_aj_leng.html", "2027-04-14"];   // Pa Aj Leng – zverejní sa 14. 4. 2027
@@ -104,6 +105,9 @@
     { t: "ludia", m: "Vetters, Hermann", k: "Vetters", r: 1914, v: "viedenský geológ, v roku 1914 písal o ropnom náleze v Gbeloch", o: [OM] },
     { t: "ludia", m: "Ottillingerová, Margarethe", k: "Ottillingerova", p: true, r: 1919, v: "rakúska manažérka (1919 – 1992), jediná žena vo vedení firmy ÖMV", o: [OM] },
     // ide na internet s Orwellom 12. 1. 2027
+    { t: "ludia", m: "Braille, Louis", od: "2027-01-04", k: "Braille", p: true, r: 1809, v: "Francúz (1809 – 1852), vymyslel písmo pre nevidiacich z vypuklých bodiek", o: [BR] },
+    { t: "ludia", m: "Barbier, Charles", od: "2027-01-04", k: "Barbier", r: 1767, v: "Francúz (1767 – 1841), vymyslel písmo z dvanástich bodiek", o: [BR] },
+    { t: "ludia", m: "Fryc, Adolf", od: "2027-01-04", k: "Fryc", v: "zakladateľ ústavu pre nevidiacich v Levoči, doplnil do Braillovho písma slovenské písmená", o: [BR] },
     { t: "ludia", m: "Fisher, Ronald", od: "2027-01-12", k: "Fisher", r: 1890, v: "britský štatistik (1890 – 1962), skúšal ochutnávanie čaju na ôsmich šálkach", o: [O] },
     { t: "ludia", m: "Bristolová, Muriel", od: "2027-01-12", k: "Bristolova", r: 1888, v: "britská vedkyňa (1888 – 1950), spoznala, čo sa nalialo prvé: čaj či mlieko", o: [O] },
 
