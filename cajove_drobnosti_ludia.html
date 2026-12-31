@@ -22,11 +22,16 @@
     <h1>Ľudia na našej stránke</h1>
 
     <figure class="ludia-obrazok">
-      <img src="obrazky/cajove_drobnosti/ludia.jpg" alt="Akvarel: šálka čaju na stolíku a okolo nej na stene oválne rámčeky s tmavými siluetami – básnik s vavrínovým vencom, pán s námorníckym klobúkom, dáma s vysokým účesom, pán v cylindri, kučeravý chlapec, fúzatý pán v klobúku a rozprávkový škriatok" width="1200" height="800">
+      <div class="ludia-stena" id="ludia-stena">
+        <img src="obrazky/cajove_drobnosti/ludia.jpg" alt="Akvarel: šálka čaju na stolíku a okolo nej na stene oválne rámčeky s tmavými siluetami – básnik s vavrínovým vencom, pán s námorníckym klobúkom, dáma s vysokým účesom, pán v cylindri, kučeravý chlapec, fúzatý pán v klobúku a rozprávkový škriatok" width="1200" height="800">
+      </div>
       <figcaption>Ilustrácia vytvorená pomocou umelej inteligencie.</figcaption>
     </figure>
 
     <p class="uvod" id="ludia-uvod">Na stránke sa spomína veľa ľudí a postáv – od starovekých básnikov cez cisárov a obchodníkov s čajom až po rozprávkové postavičky. Tu ich máte pokope: kto to bol a kde o ňom píšeme.</p>
+
+    <p class="ludia-navod">Kliknite na portrét, na šálku alebo na názov skupiny a uvidíte len ľudí, ktorí do nej patria.</p>
+    <div class="ludia-skupiny" id="ludia-skupiny" role="group" aria-label="Skupiny ľudí"></div>
 
     <p class="ludia-legenda"><span class="ludia-stvorcek pribeh"></span> píšeme o ňom viac &nbsp; <span class="ludia-stvorcek"></span> len spomenutý</p>
 
@@ -64,16 +69,39 @@
       var k = korenMena(c, o[1]);
       return o[1] + (k.charAt(0) === "#" ? encodeURI(k) : "#kto=" + encodeURIComponent(k));
     }
+    // Skupiny: portrét na obrázku (x, y, šírka, výška v percentách obrázka) a ikonky, ktoré k nemu patria.
+    var SKUPINY = [
+      { id: "salka", nazov: "Ľudia od čaju a mená na vrecúškach", ikonky: ["salka"], miesto: [36, 62, 28, 23] },
+      { id: "veniec", nazov: "Starovek", ikonky: ["veniec"], miesto: [40.2, 6, 19.6, 36.5] },
+      { id: "vladcovia", nazov: "Panovníci a vojaci", ikonky: ["koruna", "dvojrohy"], miesto: [19, 10, 15.4, 28.6] },
+      { id: "kufrik", nazov: "Firmy, obchod a vynálezy", ikonky: ["kufrik"], miesto: [5.8, 31, 15.2, 28.8] },
+      { id: "pero", nazov: "Vedci, spisovatelia a umelci", ikonky: ["pero"], miesto: [78.2, 31, 15.4, 28.8] },
+      { id: "skriatok", nazov: "Postavy z rozprávok, povestí a Biblie", ikonky: ["skriatok"], miesto: [63.6, 47.4, 14.1, 26.8] },
+      { id: "chlapec", nazov: "Deti, ktoré niečo dokázali", ikonky: ["chlapec"], miesto: [22, 47.2, 14.1, 26.8] },
+      { id: "dama", nazov: "Ženy", ikonky: ["dama"], miesto: [64.6, 10, 15.4, 28.6] }
+    ];
+    var vybrana = null, poradie = "abeceda";
+    function ikonka(c) { return c.i || { autori: "pero", postavy: "skriatok", caj: "salka" }[c.t] || ""; }
+    function patri(c, s) { return s.id === "dama" ? !!c.z : s.ikonky.indexOf(ikonka(c)) > -1; }
+    function obrazokIkonky(meno) {
+      if (!meno) return el("span", "ludia-ikonka");
+      var img = el("img", "ludia-ikonka");
+      img.src = "obrazky/cajove_drobnosti/ludia_ikonky/" + meno + ".png"; img.alt = ""; img.width = 36; img.height = 36;
+      return img;
+    }
     function radok(c) {
       var li = el("li", c.p ? "pribeh" : "");
-      li.appendChild(el("span", "ludia-meno", c.m));
-      li.appendChild(document.createTextNode(" "));
+      li.appendChild(obrazokIkonky(ikonka(c)));
+      var text = el("span", "ludia-text");
+      text.appendChild(el("span", "ludia-meno", c.m));
+      text.appendChild(document.createTextNode(" "));
       var info = el("span", "ludia-veta", "– " + c.v);
       c.o.forEach(function (o) {
         info.appendChild(document.createTextNode(" · "));
         var a = el("a", null, o[0]); a.href = skok(c, o); info.appendChild(a);
       });
-      li.appendChild(info);
+      text.appendChild(info);
+      li.appendChild(text);
       return li;
     }
     function blok(nadpis, ludiaBloku, id) {
@@ -100,11 +128,47 @@
       blok(skupiny.postavy, ludia.filter(function (c) { return c.t === "postavy"; }));
       blok(skupiny.caj, ludia.filter(function (c) { return c.t === "caj"; }));
     }
+    function skupinovo() {
+      zoznam.innerHTML = ""; pismena.hidden = true;
+      var s = ludia.filter(function (c) { return patri(c, vybrana); }).sort(function (a, b) {
+        if (poradie === "cas") return (a.r == null ? 9999 : a.r) - (b.r == null ? 9999 : b.r);
+        return a.k.localeCompare(b.k, "sk");
+      });
+      blok(vybrana.nazov + " (" + s.length + ")", s, "ludia-vyber");
+      var vsetci = el("button", "ludia-vsetci", "Ukázať všetkých"); vsetci.type = "button";
+      vsetci.addEventListener("click", function () { vyber(null); });
+      zoznam.insertBefore(vsetci, zoznam.querySelector("ul"));
+    }
+    function vykresli() { if (vybrana) skupinovo(); else if (poradie === "cas") casovo(); else abecedne(); }
+    function vyber(s) {
+      vybrana = s && vybrana !== s ? s : null;
+      Array.prototype.forEach.call(document.querySelectorAll("[data-skupina]"), function (b) {
+        b.setAttribute("aria-pressed", vybrana && b.dataset.skupina === vybrana.id ? "true" : "false");
+      });
+      vykresli();
+      if (vybrana) document.getElementById("ludia-vyber").scrollIntoView({ behavior: "smooth" });
+      else document.getElementById("ludia-stena").scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+    SKUPINY.forEach(function (s) {
+      function tlacidlo(trieda) {
+        var b = el("button", trieda); b.type = "button"; b.dataset.skupina = s.id; b.setAttribute("aria-pressed", "false");
+        b.addEventListener("click", function () { vyber(s); });
+        return b;
+      }
+      var portret = tlacidlo("ludia-portret");
+      portret.title = s.nazov; portret.setAttribute("aria-label", s.nazov);
+      ["left", "top", "width", "height"].forEach(function (p, i) { portret.style[p] = s.miesto[i] + "%"; });
+      document.getElementById("ludia-stena").appendChild(portret);
+      var stitok = tlacidlo("ludia-stitok");
+      s.ikonky.forEach(function (i) { stitok.appendChild(obrazokIkonky(i)); });
+      stitok.appendChild(el("span", null, s.nazov));
+      document.getElementById("ludia-skupiny").appendChild(stitok);
+    });
     var tlacidla = document.querySelectorAll(".ludia-prepinac button");
     Array.prototype.forEach.call(tlacidla, function (b) {
       b.addEventListener("click", function () {
         Array.prototype.forEach.call(tlacidla, function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-        if (b.dataset.poradie === "cas") casovo(); else abecedne();
+        poradie = b.dataset.poradie; vykresli();
       });
     });
     document.getElementById("ludia-uvod").textContent = "Na stránke sa spomína " + ludia.length +

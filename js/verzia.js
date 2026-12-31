@@ -1,1 +1,1 @@
-window.VERZIA = "31. 12. 2026, 23:29";
+window.VERZIA = "1. 1. 2027, 00:20";

@@ -843,6 +843,20 @@ html { scroll-padding-top: 115px; }
 .ludia-zoznam li.pribeh .ludia-meno { color: #27500a; }
 .ludia-zoznam li.pribeh .ludia-veta { color: #3b6d11; }
 .ludia-zoznam a { color: inherit; }
+/* Portréty na obrázku a ikonky skupín */
+.ludia-zoznam li { display: flex; align-items: center; gap: 12px; }
+.ludia-ikonka { flex: none; width: 36px; height: 36px; }
+.ludia-stena { position: relative; }
+.ludia-portret { position: absolute; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; transition: box-shadow 0.2s; }
+.ludia-portret:hover, .ludia-portret:focus-visible { box-shadow: 0 0 0 4px rgba(122, 158, 78, 0.55); outline: none; }
+.ludia-portret[aria-pressed="true"] { box-shadow: 0 0 0 5px var(--zelena); }
+.ludia-navod { margin: 14px 0 8px; }
+.ludia-skupiny { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.ludia-stitok { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 0.88em; text-align: left; padding: 4px 12px 4px 8px; border-radius: 18px; border: 1px solid var(--linka); background: #fff; color: var(--zelena-tmava); cursor: pointer; }
+.ludia-stitok .ludia-ikonka { width: 26px; height: 26px; }
+.ludia-stitok:hover { border-color: var(--zelena); }
+.ludia-stitok[aria-pressed="true"] { border-color: var(--zelena); background: var(--zelena-svetla); font-weight: 600; }
+.ludia-vsetci { font: inherit; font-size: 0.95em; margin: 0 0 10px; padding: 6px 16px; border-radius: 20px; border: 1px solid var(--zelena); background: var(--zelena); color: #fff; cursor: pointer; }
 .ludia-zaver { margin-top: 28px; font-style: italic; color: var(--zelena-tmava); }
 
 /* Skok zo zoznamu ľudí: meno v článku sa na chvíľu zafarbí a farba pomaly zmizne */
