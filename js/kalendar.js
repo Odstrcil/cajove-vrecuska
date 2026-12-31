@@ -21,6 +21,13 @@ window.KALENDAR = [
     odkaz: "svet_caju_lipton.html#thomas", odkaz_text: "Príbeh Thomasa Liptona"
   },
   {
+    den: 3, mesiac: 1, rok: 1892,
+    nazov: "Narodil sa J. R. R. Tolkien",
+    popis: "Autor Hobita a Pána prsteňov mal ako žiak s kamarátmi tajný čajový klub. Tretieho januára o deviatej večer mu ľudia na celom svete pripíjajú na počesť. Alkohol to byť nemusí, pokojne aj čaj.",
+    priblizne: false, vlastny: false, druh: "osobnost",
+    odkaz: "svet_caju_tolkien.html", odkaz_text: "Tajný čaj v školskej knižnici", odkaz_od: "2027-01-03"   // odkaz sa ukáže až 3. 1. 2027 (v deň narodenín)
+  },
+  {
     den: 4, mesiac: 1, rok: 1809,
     nazov: "Narodil sa Louis Braille",
     popis: "Na jeho narodeniny pripadá Svetový deň Braillovho písma. Písmo z vypuklých bodiek čítajú nevidiaci prstami. Vedeli ste, že ho nájdete aj na niektorých krabičkách čaju?",

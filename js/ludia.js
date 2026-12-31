@@ -24,6 +24,7 @@
       PO = ["Posledné okienko", "zivot_zberatela_dennik_2026_12_24.html"],
       VK = ["Vianočné krabičky", "krabicky_vianocne.html"],
       J = ["Domček, ktorý si nemohli vziať domov", "svet_caju_jones.html"],     // ide na internet s Jonesom 21. 12. 2026
+      TO = ["Tajný čaj v školskej knižnici", "svet_caju_tolkien.html", "2027-01-03"],
       BR = ["Krabička, ktorá sa číta prstami", "krabicky_leros_braill.html", "2027-01-04"],
       O = ["Jedenásť pravidiel pána Orwella", "svet_caju_orwell.html", "2027-01-12"],   // tretí údaj = dátum zverejnenia odkazu
       P3 = ["Tretie pristátie v prístave Meinl", "zivot_zberatela_dennik_2026_12_18.html", "2026-12-22"],
@@ -105,6 +106,12 @@
     { t: "ludia", m: "Vetters, Hermann", k: "Vetters", r: 1914, v: "viedenský geológ, v roku 1914 písal o ropnom náleze v Gbeloch", o: [OM] },
     { t: "ludia", m: "Ottillingerová, Margarethe", k: "Ottillingerova", p: true, r: 1919, v: "rakúska manažérka (1919 – 1992), jediná žena vo vedení firmy ÖMV", o: [OM] },
     // ide na internet s Orwellom 12. 1. 2027
+    { t: "ludia", m: "Tolkien, J. R. R.", od: "2027-01-03", k: "Tolkien", p: true, r: 1892, v: "anglický spisovateľ (1892 – 1973), autor Hobita a Pána prsteňov", o: [TO] },
+    { t: "ludia", m: "Brattová, Edith", od: "2027-01-03", k: "Brattova", v: "Tolkienova manželka, spolu hádzali kocky cukru do klobúkov", o: [TO] },
+    { t: "ludia", m: "Gilson, Rob", od: "2027-01-03", k: "Gilson", v: "syn riaditeľa školy, člen Tolkienovho čajového klubu", o: [TO] },
+    { t: "ludia", m: "Wiseman, Christopher", od: "2027-01-03", k: "Wiseman", v: "člen Tolkienovho čajového klubu, Tolkien po ňom pomenoval syna", o: [TO] },
+    { t: "ludia", m: "Smith, Geoffrey Bache", od: "2027-01-03", k: "Smith", v: "básnik, člen Tolkienovho čajového klubu", o: [TO] },
+    { t: "ludia", m: "Barnsley, Thomas", od: "2027-01-03", k: "Barnsley", v: "člen Tolkienovho čajového klubu s prezývkou Čajový koláčik", o: [TO] },
     { t: "ludia", m: "Braille, Louis", od: "2027-01-04", k: "Braille", p: true, r: 1809, v: "Francúz (1809 – 1852), vymyslel písmo pre nevidiacich z vypuklých bodiek", o: [BR] },
     { t: "ludia", m: "Barbier, Charles", od: "2027-01-04", k: "Barbier", r: 1767, v: "Francúz (1767 – 1841), vymyslel písmo z dvanástich bodiek", o: [BR] },
     { t: "ludia", m: "Fryc, Adolf", od: "2027-01-04", k: "Fryc", v: "zakladateľ ústavu pre nevidiacich v Levoči, doplnil do Braillovho písma slovenské písmená", o: [BR] },
