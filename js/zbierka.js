@@ -513,7 +513,17 @@ window.ZBIERKA = [
         na_obale: "Vpredu kvety a byliny – nechtík, fialky, vres. Vzadu „From the apothecary“ (z lekárne), 1,5 g, kód 9074C-2P.",
         priprava: "100 °C, 1/4 l, 10 minút",
         rastliny: [],
-        poznamka: "Jeden názov v štyroch jazykoch. Byliny sú len na obrázku, zloženie na vrecúšku nie je." }
+        poznamka: "Jeden názov v štyroch jazykoch. Byliny sú len na obrázku, zloženie na vrecúšku nie je." },
+      { cislo: "003", nazov: "Dýchací cesty – Dýchacie cesty – Drogi oddechowe – Afectiuni respiratorii", preklad: "dýchacie cesty (česky, slovensky, poľsky, rumunsky)",
+        na_obale: "Vpredu šípky, ružový kvet a byliny, nápisy sú bledomodré. Vzadu modrá plocha, „From the apothecary“ (z lekárne), 1,5 g, kód 9072C-2P.",
+        priprava: "100 °C, 1/4 l, 10 minút",
+        rastliny: ["ruža šípová", "ibištek", "baza čierna", "lipa", "skorocel kopijovitý", "echinacea"],
+        poznamka: "Čaj s rovnakým názvom je aj Dr.Max 001, ale v staršom obale. Zloženie na vrecúšku nie je, opísal som ho z krabičky." },
+      { cislo: "004", nazov: "Zázvor s citrónem – Zázvor s citrónom – Imbir z cytryną – Ghimbir cu lămâie", preklad: "zázvor s citrónom (česky, slovensky, poľsky, rumunsky)",
+        na_obale: "Vpredu zázvor, citrón, mäta a lipový kvet, nápisy sú hnedé. Vzadu hnedá plocha, „From the apothecary“ (z lekárne), 1,5 g, kód 9082C-3P.",
+        priprava: "100 °C, 1/4 l, 10 minút",
+        rastliny: ["zázvor", "mäta pieporná", "lipa", "rooibos", "citrón"],
+        poznamka: "Zloženie je z krabičky, na vrecúšku nie je. Citrónovej kôry je v čaji len jedno percento, citrónovú chuť robí hlavne aróma." }
     ]
   },
   {
@@ -1250,7 +1260,12 @@ window.ZBIERKA = [
         na_obale: "Biele vrecúško so zlatým koreňom zázvoru.",
         priprava: "200 ml, 8 minút",
         rastliny: ["zázvor"],
-        poznamka: "" }
+        poznamka: "" },
+      { cislo: "006", nazov: "Ja som detský čaj", preklad: "",
+        na_obale: "Bledomodré vrecúško s dvoma veľkými očami a oranžovým nápisom. Vzadu to isté, ale bez očí. K vrecúšku patrí biela visačka s logom Bercoff.",
+        priprava: "100 °C, 250 ml, 5–8 minút, 1,75 g",
+        rastliny: ["rumanček kamilkový", "ruža šípová", "jablko", "majorán", "mäta pieporná", "echinacea", "sladké drievko"],
+        poznamka: "Na vrecúšku nie je napísané, čo je vo vnútri. Prezradila to až žltá krabička so smutným modrým slonom, ktorý má chobot zapchatý korkom. Čaj sa na nej volá „Ja som soplík“. Je v ňom aj vanilková aróma." }
     ]
   },
   {
