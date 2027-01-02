@@ -250,6 +250,23 @@
     });
     obsah.appendChild(strany);
 
+    // Malý obrázok krabičky, v ktorej vrecúško býva (len kde máme fotku <cislo>_k.jpg; nápad Uja Ľuba, 2. 1. 2027).
+    if (v.krabicka) {
+      var kr = el("figure", "okno-krabicka");
+      var ka = el("a");
+      ka.href = cesta(f, v.cislo, "k");
+      var ki = el("img");
+      ki.src = cesta(f, v.cislo, "k");
+      ki.alt = "Krabička: " + f.nazov + " " + v.nazov;
+      ka.appendChild(ki);
+      kr.appendChild(ka);
+      var kp = el("figcaption");
+      kp.appendChild(el("strong", null, "Takto vyzerá krabička"));
+      kp.appendChild(el("span", null, v.krabicka));
+      kr.appendChild(kp);
+      obsah.appendChild(kr);
+    }
+
     var dl = el("dl", "okno-udaje");
     function riadok(nazov, hodnota) {
       if (!hodnota) return;

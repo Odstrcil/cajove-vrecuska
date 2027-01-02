@@ -35,6 +35,7 @@
 //
 // id:        názov priečinka s obrázkami (obrazky/zbierka/<id>/), malými písmenami bez mäkčeňov
 // obrázky:   <cislo>_p.jpg (predná strana), <cislo>_z.jpg (zadná), <cislo>_p_male.jpg (náhľad)
+// krabicka:  nepovinné – veta ku krabičke; obrázok krabičky je <cislo>_k.jpg, ukáže sa malý v okienku vrecúška
 // rastliny:  mená rastlín; ak má rastlina vlastnú stránku (RASTLINY_STRANKY), stane sa z nej odkaz
 // Prázdne údaje ("") sa na stránke neukážu.
 window.ZBIERKA = [
@@ -1265,7 +1266,8 @@ window.ZBIERKA = [
         na_obale: "Bledomodré vrecúško s dvoma veľkými očami a oranžovým nápisom. Vzadu to isté, ale bez očí. K vrecúšku patrí biela visačka s logom Bercoff.",
         priprava: "100 °C, 250 ml, 5–8 minút, 1,75 g",
         rastliny: ["rumanček kamilkový", "ruža šípová", "jablko", "majorán", "mäta pieporná", "echinacea", "sladké drievko"],
-        poznamka: "Na vrecúšku nie je napísané, čo je vo vnútri. Prezradila to až žltá krabička so smutným modrým slonom, ktorý má chobot zapchatý korkom. Čaj sa na nej volá „Ja som soplík“. Je v ňom aj vanilková aróma." }
+        krabicka: "Na krabičke sa volá inak: „Ja som soplík“, po česky „Já jsem soplík“.",
+        poznamka: "Na vrecúšku nie je napísané, čo je vo vnútri, prezradila to až krabička. Na jej slovenskej strane je smutný slon s chobotom zapchatým korkom, na českej už drží kvety a usmieva sa. V čaji je aj vanilková aróma." }
     ]
   },
   {

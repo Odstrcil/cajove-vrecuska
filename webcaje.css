@@ -485,6 +485,12 @@ html { scroll-padding-top: 115px; }
 .okno-strany figure { margin: 0; }
 .okno-strany img { border-radius: 4px; }
 .okno-strany figcaption { font-size: 0.85em; color: var(--text-jemny); }
+/* Krabička k vrecúšku – malá, vedľa nej veta */
+.okno-krabicka { display: flex; align-items: center; gap: 14px; margin: 14px 0 0; padding: 10px; border: 1px solid var(--linka); border-radius: 8px; }
+.okno-krabicka a { flex: 0 0 84px; }
+.okno-krabicka img { display: block; width: 84px; height: auto; border-radius: 4px; }
+.okno-krabicka figcaption { font-size: 0.9em; color: var(--text-jemny); margin: 0; text-align: left; }
+.okno-krabicka figcaption strong { display: block; color: var(--zelena-tmava); font-weight: 600; }
 .okno-udaje { margin: 16px 0 0; }
 .okno-udaje dt { font-weight: 600; color: var(--zelena-tmava); margin-top: 8px; }
 .okno-udaje dd { margin: 0; }
